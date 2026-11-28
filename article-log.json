@@ -103,6 +103,58 @@
       "series_order": 3,
       "skill_slug": "grill-with-docs",
       "next_cursor": "https://www.aihero.dev/skills-to-spec"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "ai",
+      "title": "少做几个工具，交回能用的上下文",
+      "url": "https://stelfojia2023.github.io/2026/11/29/ai-tools-for-agents/",
+      "source": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-11-29",
+      "category": "tongjian",
+      "title": "这座城要做保障，户数先减",
+      "url": "https://stelfojia2023.github.io/2026/11/29/tongjian-jinyang-yinduo/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "必以為歸",
+      "next_start": "及智宣子卒，智襄子為政",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-11-29",
+      "category": "agama",
+      "title": "第4经：五个「不」还在，就越不过生死之怖",
+      "url": "https://stelfojia2023.github.io/2026/11/29/agama-sa4-not-past-fear/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第4经 p.1b06–1b15，至「歡喜奉行」",
+      "next_start": "T02n0099 第5经 p.1b16「於色愛喜者，則於苦愛喜」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-11-29",
+      "category": "matt",
+      "title": "第4课：决定已经做完，才写成规格",
+      "url": "https://stelfojia2023.github.io/2026/11/29/matt-to-spec/",
+      "source": "https://www.aihero.dev/skills-to-spec",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 4,
+      "skill_slug": "to-spec",
+      "next_cursor": "https://www.aihero.dev/skills-to-tickets"
     }
   ],
   "cursors": {
