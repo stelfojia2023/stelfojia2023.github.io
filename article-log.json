@@ -162,7 +162,7 @@
       "title": "下一班没有记忆，进度要留在文件里",
       "url": "https://stelfojia2023.github.io/2026/11/30/ai-long-running-harness/",
       "source": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -175,7 +175,7 @@
       "title": "一宴羞辱了人，他说谁敢兴难",
       "url": "https://stelfojia2023.github.io/2026/11/30/tongjian-lantai-no-prep/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "弗聽",
       "next_start": "智伯請地於韓康子",
       "series_order": null,
@@ -188,7 +188,7 @@
       "title": "第5经：对色爱喜，就是对苦爱喜",
       "url": "https://stelfojia2023.github.io/2026/11/30/agama-sa5-delight-suffering/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第5经 p.1b16–1c01，至「歡喜奉行」",
       "next_start": "T02n0099 第6经 p.1c02「於色不知、不明、不離欲貪、心不解脫者，則不能越生、老、病、死怖」",
       "series_order": null,
@@ -201,7 +201,7 @@
       "title": "第5课：一条票要能单独演示",
       "url": "https://stelfojia2023.github.io/2026/11/30/matt-to-tickets/",
       "source": "https://www.aihero.dev/skills-to-tickets",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 5,
@@ -212,26 +212,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-11-29 已核验上线《少做几个工具，交回能用的上下文》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-11-30 已核验上线《下一班没有记忆，进度要留在文件里》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "及智宣子卒，智襄子為政",
-      "next_start": "及智宣子卒，智襄子為政",
-      "read_until": "必以為歸",
-      "note": "2026-11-29 已核验上线，读到「必以為歸」。下篇从「及智宣子卒，智襄子為政」接。"
+      "next": "智伯請地於韓康子",
+      "next_start": "智伯請地於韓康子",
+      "read_until": "弗聽",
+      "note": "2026-11-30 已核验上线，读到「弗聽」。下篇从「智伯請地於韓康子」接。"
     },
     "agama": {
-      "next": "T02n0099 第5经 p.1b16「於色愛喜者，則於苦愛喜」",
-      "next_start": "T02n0099 第5经 p.1b16「於色愛喜者，則於苦愛喜」",
-      "read_until": "T02n0099 第4经 p.1b06–1b15，至「歡喜奉行」",
-      "note": "2026-11-29 已核验上线第4经。下一天从第5经 p.1b16 接，不要跳经，也不要把「愛喜」写进第4经。"
+      "next": "T02n0099 第6经 p.1c02「於色不知、不明、不離欲貪、心不解脫者，則不能越生、老、病、死怖」",
+      "next_start": "T02n0099 第6经 p.1c02「於色不知、不明、不離欲貪、心不解脫者，則不能越生、老、病、死怖」",
+      "read_until": "T02n0099 第5经 p.1b16–1c01，至「歡喜奉行」",
+      "note": "2026-11-30 已核验上线第5经。下一天从第6经 p.1c02 接，不要跳经，也不要把「越生、老、病、死怖」写进第5经。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-to-tickets",
-      "next_cursor": "https://www.aihero.dev/skills-to-tickets",
-      "series_order": 5,
-      "skill_slug": "to-tickets",
-      "note": "第4课 to-spec 已于 2026-11-29 核验上线。下一课是 series_order 5，/to-tickets。说明页主链在 to-spec 之后是 to-tickets。总览页推荐名单里仍有 /to-prd 旧名；与主链不一致时跟主链。"
+      "next": "https://www.aihero.dev/skills-implement",
+      "next_cursor": "https://www.aihero.dev/skills-implement",
+      "series_order": 6,
+      "skill_slug": "implement",
+      "note": "第5课 to-tickets 已于 2026-11-30 核验上线。下一课是 series_order 6，/implement。说明页主链在 to-tickets 之后是 implement。implement-spec 是另一条往下的路，不提前。总览页推荐名单里仍有 /to-prd、/to-issues 旧名；与主链不一致时跟主链。"
     }
   },
   "entry_schema": {
