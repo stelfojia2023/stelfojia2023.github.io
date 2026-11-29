@@ -155,6 +155,58 @@
       "series_order": 4,
       "skill_slug": "to-spec",
       "next_cursor": "https://www.aihero.dev/skills-to-tickets"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "ai",
+      "title": "下一班没有记忆，进度要留在文件里",
+      "url": "https://stelfojia2023.github.io/2026/11/30/ai-long-running-harness/",
+      "source": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-11-30",
+      "category": "tongjian",
+      "title": "一宴羞辱了人，他说谁敢兴难",
+      "url": "https://stelfojia2023.github.io/2026/11/30/tongjian-lantai-no-prep/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "弗聽",
+      "next_start": "智伯請地於韓康子",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-11-30",
+      "category": "agama",
+      "title": "第5经：对色爱喜，就是对苦爱喜",
+      "url": "https://stelfojia2023.github.io/2026/11/30/agama-sa5-delight-suffering/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第5经 p.1b16–1c01，至「歡喜奉行」",
+      "next_start": "T02n0099 第6经 p.1c02「於色不知、不明、不離欲貪、心不解脫者，則不能越生、老、病、死怖」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-11-30",
+      "category": "matt",
+      "title": "第5课：一条票要能单独演示",
+      "url": "https://stelfojia2023.github.io/2026/11/30/matt-to-tickets/",
+      "source": "https://www.aihero.dev/skills-to-tickets",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 5,
+      "skill_slug": "to-tickets",
+      "next_cursor": "https://www.aihero.dev/skills-implement"
     }
   ],
   "cursors": {
