@@ -207,6 +207,58 @@
       "series_order": 5,
       "skill_slug": "to-tickets",
       "next_cursor": "https://www.aihero.dev/skills-implement"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "ai",
+      "title": "写进记忆，是在猜以后还用得上",
+      "url": "https://stelfojia2023.github.io/2026/12/01/ai-agent-memory-components/",
+      "source": "https://www.anthropic.com/research/components-of-agent-memory",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-01",
+      "category": "tongjian",
+      "title": "一万户送出去，他说我们就能等",
+      "url": "https://stelfojia2023.github.io/2026/12/01/tongjian-han-wanjia/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "智伯悅",
+      "next_start": "又求地於魏桓子",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-01",
+      "category": "agama",
+      "title": "第6经：不离欲贪还在，就越不过生死之怖",
+      "url": "https://stelfojia2023.github.io/2026/12/01/agama-sa6-cross-fear/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第6经 p.1c02–1c10，至「歡喜奉行」",
+      "next_start": "T02n0099 第7经 p.1c11「於色愛喜者，則於苦愛喜；於苦愛喜者，則於苦不得解脫」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-01",
+      "category": "matt",
+      "title": "第6课：计划已经定了，才在当前分支上做成",
+      "url": "https://stelfojia2023.github.io/2026/12/01/matt-implement/",
+      "source": "https://www.aihero.dev/skills-implement",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 6,
+      "skill_slug": "implement",
+      "next_cursor": "https://www.aihero.dev/skills-code-review"
     }
   ],
   "cursors": {
