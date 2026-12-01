@@ -266,7 +266,7 @@
       "title": "人来掌舵，代码由代理写完",
       "url": "https://stelfojia2023.github.io/2026/12/02/ai-harness-engineering/",
       "source": "https://openai.com/index/harness-engineering/",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -279,7 +279,7 @@
       "title": "无故要地，他说先给，好让对方骄",
       "url": "https://stelfojia2023.github.io/2026/12/02/tongjian-wei-huanzi/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "復與之萬家之邑一",
       "next_start": "智伯又求蔺、皋狼之地於赵襄子",
       "series_order": null,
@@ -292,7 +292,7 @@
       "title": "第7经：对色爱喜，就是对苦爱喜",
       "url": "https://stelfojia2023.github.io/2026/12/02/agama-sa7-delight-liberation/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第7经 p.1c11–1c19，至「歡喜奉行」",
       "next_start": "T02n0099 第8经 p.1c22「過去、未來色無常，況現在色」",
       "series_order": null,
@@ -305,7 +305,7 @@
       "title": "第7课：标准和规格分开审，不要合成一个胜负",
       "url": "https://stelfojia2023.github.io/2026/12/02/matt-code-review/",
       "source": "https://www.aihero.dev/skills-code-review",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 7,
@@ -316,26 +316,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-01 已核验上线《写进记忆，是在猜以后还用得上》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-02 已核验上线《人来掌舵，代码由代理写完》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "又求地於魏桓子",
-      "next_start": "又求地於魏桓子",
-      "read_until": "智伯悅",
-      "note": "2026-12-01 已核验上线，读到「智伯悅」。下篇从「又求地於魏桓子」接。"
+      "next": "智伯又求蔺、皋狼之地於赵襄子",
+      "next_start": "智伯又求蔺、皋狼之地於赵襄子",
+      "read_until": "復與之萬家之邑一",
+      "note": "2026-12-02 已核验上线，读到「復與之萬家之邑一」。下篇从「智伯又求蔺、皋狼之地於赵襄子」接。维基文库该处有〔蔺〕(蔡)校记。"
     },
     "agama": {
-      "next": "T02n0099 第7经 p.1c11「於色愛喜者，則於苦愛喜；於苦愛喜者，則於苦不得解脫」",
-      "next_start": "T02n0099 第7经 p.1c11「於色愛喜者，則於苦愛喜；於苦愛喜者，則於苦不得解脫」",
-      "read_until": "T02n0099 第6经 p.1c02–1c10，至「歡喜奉行」",
-      "note": "2026-12-01 已核验上线第6经。下一天从第7经 p.1c11 接，不要跳经，也不要把爱喜写进第6经。"
+      "next": "T02n0099 第8经 p.1c22「過去、未來色無常，況現在色」",
+      "next_start": "T02n0099 第8经 p.1c22「過去、未來色無常，況現在色」",
+      "read_until": "T02n0099 第7经 p.1c11–1c19，至「歡喜奉行」",
+      "note": "2026-12-02 已核验上线第7经。下一天从第8经 p.1c22 接，不要把摄颂写进第7经，也不要把第5经多出来的不明、不离欲或断苦补进第7经。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-code-review",
-      "next_cursor": "https://www.aihero.dev/skills-code-review",
-      "series_order": 7,
-      "skill_slug": "code-review",
-      "note": "第6课 implement 已于 2026-12-01 核验上线。下一课是 series_order 7，/code-review。说明页主链在 implement 之后是 code-review。implement-spec 是另一条路，不提前。总览页推荐名单里仍有 /to-prd、/to-issues；与主链不一致时跟主链。总览页主链章节的 markdown 地址当天打开是 404，顺序改跟两份说明页印出的同一句主链。"
+      "next": "https://www.aihero.dev/skills-retro",
+      "next_cursor": "https://www.aihero.dev/skills-retro",
+      "series_order": 8,
+      "skill_slug": "retro",
+      "note": "第7课 code-review 已于 2026-12-02 核验上线。下一课是 series_order 8，/retro。说明页主链在 code-review 之后是 retro。implement-spec 是另一条路，不提前。总览页推荐名单与主链不一致时跟主链。"
     }
   },
   "entry_schema": {
