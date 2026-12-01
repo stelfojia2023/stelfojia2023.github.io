@@ -259,6 +259,58 @@
       "series_order": 6,
       "skill_slug": "implement",
       "next_cursor": "https://www.aihero.dev/skills-code-review"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai",
+      "title": "人来掌舵，代码由代理写完",
+      "url": "https://stelfojia2023.github.io/2026/12/02/ai-harness-engineering/",
+      "source": "https://openai.com/index/harness-engineering/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-02",
+      "category": "tongjian",
+      "title": "无故要地，他说先给，好让对方骄",
+      "url": "https://stelfojia2023.github.io/2026/12/02/tongjian-wei-huanzi/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "復與之萬家之邑一",
+      "next_start": "智伯又求蔺、皋狼之地於赵襄子",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-02",
+      "category": "agama",
+      "title": "第7经：对色爱喜，就是对苦爱喜",
+      "url": "https://stelfojia2023.github.io/2026/12/02/agama-sa7-delight-liberation/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第7经 p.1c11–1c19，至「歡喜奉行」",
+      "next_start": "T02n0099 第8经 p.1c22「過去、未來色無常，況現在色」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-02",
+      "category": "matt",
+      "title": "第7课：标准和规格分开审，不要合成一个胜负",
+      "url": "https://stelfojia2023.github.io/2026/12/02/matt-code-review/",
+      "source": "https://www.aihero.dev/skills-code-review",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 7,
+      "skill_slug": "code-review",
+      "next_cursor": "https://www.aihero.dev/skills-retro"
     }
   ],
   "cursors": {
