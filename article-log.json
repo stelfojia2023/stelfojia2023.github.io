@@ -311,6 +311,58 @@
       "series_order": 7,
       "skill_slug": "code-review",
       "next_cursor": "https://www.aihero.dev/skills-retro"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai",
+      "title": "代理回路一次只推进一轮",
+      "url": "https://stelfojia2023.github.io/2026/12/03/ai-unrolling-agent-loop/",
+      "source": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-03",
+      "category": "tongjian",
+      "title": "不给蔺与皋狼，他改走晋阳",
+      "url": "https://stelfojia2023.github.io/2026/12/03/tongjian-zhao-lin-gaolang/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "乃走晉陽",
+      "next_start": "三家以國人圍而灌之",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-03",
+      "category": "agama",
+      "title": "第8经：过去未来无常，何况现在",
+      "url": "https://stelfojia2023.github.io/2026/12/03/agama-sa8-three-times/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第8经 p.1c22–2a01，至「歡喜奉行」",
+      "next_start": "T02n0099 第9经 p.2a02「色無常，無常即苦」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-03",
+      "category": "matt",
+      "title": "第8课：改环境，不改这一次写出的代码",
+      "url": "https://stelfojia2023.github.io/2026/12/03/matt-retro/",
+      "source": "https://www.aihero.dev/skills-retro",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 8,
+      "skill_slug": "retro",
+      "next_cursor": "https://www.aihero.dev/skills-grill-me"
     }
   ],
   "cursors": {
