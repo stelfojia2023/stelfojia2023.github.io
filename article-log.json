@@ -363,6 +363,58 @@
       "series_order": 8,
       "skill_slug": "retro",
       "next_cursor": "https://www.aihero.dev/skills-grill-me"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "ai",
+      "title": "多代理先把检索拆开并行",
+      "url": "https://stelfojia2023.github.io/2026/12/04/ai-multi-agent-research/",
+      "source": "https://www.anthropic.com/research/multi-agent-research-system",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-04",
+      "category": "tongjian",
+      "title": "水能灭国，肘与足先动了",
+      "url": "https://stelfojia2023.github.io/2026/12/04/tongjian-jinyang-flood/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "絺疵請使於齊",
+      "next_start": "趙襄子使張孟談潛出見二子",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-04",
+      "category": "agama",
+      "title": "第9经：无常即苦，苦即非我",
+      "url": "https://stelfojia2023.github.io/2026/12/04/agama-sa9-impermanence-suffering/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第9经 p.2a02–2a11，至「歡喜奉行」",
+      "next_start": "T02n0099 第10经 p.2a12「於色解脫，於受、想、行、識解脫」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-04",
+      "category": "matt",
+      "title": "第9课：先把松散想法问到能承诺",
+      "url": "https://stelfojia2023.github.io/2026/12/04/matt-grill-me/",
+      "source": "https://www.aihero.dev/skills-grill-me",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 9,
+      "skill_slug": "grill-me",
+      "next_cursor": "https://www.aihero.dev/skills-wayfinder"
     }
   ],
   "cursors": {
