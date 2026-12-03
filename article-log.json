@@ -370,7 +370,7 @@
       "title": "多代理先把检索拆开并行",
       "url": "https://stelfojia2023.github.io/2026/12/04/ai-multi-agent-research/",
       "source": "https://www.anthropic.com/research/multi-agent-research-system",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -383,7 +383,7 @@
       "title": "水能灭国，肘与足先动了",
       "url": "https://stelfojia2023.github.io/2026/12/04/tongjian-jinyang-flood/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "絺疵請使於齊",
       "next_start": "趙襄子使張孟談潛出見二子",
       "series_order": null,
@@ -396,7 +396,7 @@
       "title": "第9经：无常即苦，苦即非我",
       "url": "https://stelfojia2023.github.io/2026/12/04/agama-sa9-impermanence-suffering/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第9经 p.2a02–2a11，至「歡喜奉行」",
       "next_start": "T02n0099 第10经 p.2a12「於色解脫，於受、想、行、識解脫」",
       "series_order": null,
@@ -409,7 +409,7 @@
       "title": "第9课：先把松散想法问到能承诺",
       "url": "https://stelfojia2023.github.io/2026/12/04/matt-grill-me/",
       "source": "https://www.aihero.dev/skills-grill-me",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 9,
@@ -420,26 +420,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-03 已核验上线《代理回路一次只推进一轮》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-04 已核验上线《多代理先把检索拆开并行》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "三家以國人圍而灌之",
-      "next_start": "三家以國人圍而灌之",
-      "read_until": "乃走晉陽",
-      "note": "2026-12-03 已核验上线，读到「乃走晉陽」。下篇从「三家以國人圍而灌之」接。本篇〔蔺〕已按维基文库校记从蔡改回蔺。"
+      "next": "趙襄子使張孟談潛出見二子",
+      "next_start": "趙襄子使張孟談潛出見二子",
+      "read_until": "絺疵請使於齊",
+      "note": "2026-12-04 已核验上线，读到「絺疵請使於齊」。下篇从「趙襄子使張孟談潛出見二子」接。"
     },
     "agama": {
-      "next": "T02n0099 第9经 p.2a02「色無常，無常即苦」",
-      "next_start": "T02n0099 第9经 p.2a02「色無常，無常即苦」",
-      "read_until": "T02n0099 第8经 p.1c22–2a01，至「歡喜奉行」",
-      "note": "2026-12-03 已核验上线第8经。下一天从第9经 p.2a02 接。不要把第5经多出来的不明、不离欲或断苦补进第8经；色句「不欲」与识句「不欣」按大正藏分用。"
+      "next": "T02n0099 第10经 p.2a12「於色解脫，於受、想、行、識解脫」",
+      "next_start": "T02n0099 第10经 p.2a12「於色解脫，於受、想、行、識解脫」",
+      "read_until": "T02n0099 第9经 p.2a02–2a11，至「歡喜奉行」",
+      "note": "2026-12-04 已核验上线第9经。下一天从第10经 p.2a12 接。色句「真實正觀」与五蕴句「真實觀」按大正藏分用；不要把第8经三世句补进第9经。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-grill-me",
-      "next_cursor": "https://www.aihero.dev/skills-grill-me",
-      "series_order": 9,
-      "skill_slug": "grill-me",
-      "note": "第8课 retro 已于 2026-12-03 核验上线，主链收束。下一课按目录进入 Shaping，series_order 9，/grill-me。implement-spec 仍是另一条路。pr 说明页虽插在 code-review 与 retro 之间，主链印句无 pr，已随主链跳过。总览页推荐名单与主链不一致时跟主链。"
+      "next": "https://www.aihero.dev/skills-wayfinder",
+      "next_cursor": "https://www.aihero.dev/skills-wayfinder",
+      "series_order": 10,
+      "skill_slug": "wayfinder",
+      "note": "第9课 grill-me 已于 2026-12-04 核验上线。下一课按说明页三种 grilling 入口对照表，在 grill-with-docs 已讲过后进入 wayfinder。总览页推荐名单与说明页对照表不一致时跟说明页。"
     }
   },
   "entry_schema": {
