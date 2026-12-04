@@ -415,6 +415,19 @@
       "series_order": 9,
       "skill_slug": "grill-me",
       "next_cursor": "https://www.aihero.dev/skills-wayfinder"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "tongjian",
+      "title": "先问谁把关：田子方的两课",
+      "url": "https://stelfojia2023.github.io/2026/12/03/tongjian-lundao-tian-zifang/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
