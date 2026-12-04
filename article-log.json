@@ -415,6 +415,19 @@
       "series_order": 9,
       "skill_slug": "grill-me",
       "next_cursor": "https://www.aihero.dev/skills-wayfinder"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "agama",
+      "title": "龟藏六：不必伸出头去应战",
+      "url": "https://stelfojia2023.github.io/2026/12/04/agama-lundao-gui-cang-liu/",
+      "source": "https://agama.buddhason.org/SA/SA1167.htm",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
