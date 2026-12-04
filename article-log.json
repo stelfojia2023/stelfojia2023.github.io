@@ -415,6 +415,58 @@
       "series_order": 9,
       "skill_slug": "grill-me",
       "next_cursor": "https://www.aihero.dev/skills-wayfinder"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ai",
+      "title": "评测要把终态和轨迹分开看",
+      "url": "https://stelfojia2023.github.io/2026/12/05/ai-agent-evals/",
+      "source": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-05",
+      "category": "tongjian",
+      "title": "唇亡齿寒，先约后决水",
+      "url": "https://stelfojia2023.github.io/2026/12/05/tongjian-zhangmengtan-alliance/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "唯輔果在",
+      "next_start": "臣光曰：智伯之亡也，才勝德也",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-05",
+      "category": "agama",
+      "title": "第10经：观成了，就从五蕴解脱",
+      "url": "https://stelfojia2023.github.io/2026/12/05/agama-sa10-liberation/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第10经 p.2a12–2a20，至「歡喜奉行」",
+      "next_start": "T02n0099 第11经 p.2a21「色無常，若因、若緣生諸色者」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-05",
+      "category": "matt",
+      "title": "第10课：太大就先画决策地图",
+      "url": "https://stelfojia2023.github.io/2026/12/05/matt-wayfinder/",
+      "source": "https://www.aihero.dev/skills-wayfinder",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 10,
+      "skill_slug": "wayfinder",
+      "next_cursor": "https://www.aihero.dev/skills-domain-modeling"
     }
   ],
   "cursors": {
