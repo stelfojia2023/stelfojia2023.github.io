@@ -422,7 +422,7 @@
       "title": "评测要把终态和轨迹分开看",
       "url": "https://stelfojia2023.github.io/2026/12/05/ai-agent-evals/",
       "source": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -435,7 +435,7 @@
       "title": "唇亡齿寒，先约后决水",
       "url": "https://stelfojia2023.github.io/2026/12/05/tongjian-zhangmengtan-alliance/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "唯輔果在",
       "next_start": "臣光曰：智伯之亡也，才勝德也",
       "series_order": null,
@@ -448,7 +448,7 @@
       "title": "第10经：观成了，就从五蕴解脱",
       "url": "https://stelfojia2023.github.io/2026/12/05/agama-sa10-liberation/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第10经 p.2a12–2a20，至「歡喜奉行」",
       "next_start": "T02n0099 第11经 p.2a21「色無常，若因、若緣生諸色者」",
       "series_order": null,
@@ -461,7 +461,7 @@
       "title": "第10课：太大就先画决策地图",
       "url": "https://stelfojia2023.github.io/2026/12/05/matt-wayfinder/",
       "source": "https://www.aihero.dev/skills-wayfinder",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 10,
@@ -472,26 +472,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-04 已核验上线《多代理先把检索拆开并行》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-05 已核验上线《评测要把终态和轨迹分开看》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "趙襄子使張孟談潛出見二子",
-      "next_start": "趙襄子使張孟談潛出見二子",
-      "read_until": "絺疵請使於齊",
-      "note": "2026-12-04 已核验上线，读到「絺疵請使於齊」。下篇从「趙襄子使張孟談潛出見二子」接。"
+      "next": "臣光曰：智伯之亡也，才勝德也",
+      "next_start": "臣光曰：智伯之亡也，才勝德也",
+      "read_until": "唯輔果在",
+      "note": "2026-12-05 已核验上线，读到「唯輔果在」。下篇从「臣光曰：智伯之亡也，才勝德也」接。"
     },
     "agama": {
-      "next": "T02n0099 第10经 p.2a12「於色解脫，於受、想、行、識解脫」",
-      "next_start": "T02n0099 第10经 p.2a12「於色解脫，於受、想、行、識解脫」",
-      "read_until": "T02n0099 第9经 p.2a02–2a11，至「歡喜奉行」",
-      "note": "2026-12-04 已核验上线第9经。下一天从第10经 p.2a12 接。色句「真實正觀」与五蕴句「真實觀」按大正藏分用；不要把第8经三世句补进第9经。"
+      "next": "T02n0099 第11经 p.2a21「色無常，若因、若緣生諸色者」",
+      "next_start": "T02n0099 第11经 p.2a21「色無常，若因、若緣生諸色者」",
+      "read_until": "T02n0099 第10经 p.2a12–2a20，至「歡喜奉行」",
+      "note": "2026-12-05 已核验上线第10经。下一天从第11经 p.2a21 接。本经色句与五蕴句都用「真實觀」「即非我所」；不要把第9经的「真實正觀」「亦非我所」或厌离句补进第10经。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-wayfinder",
-      "next_cursor": "https://www.aihero.dev/skills-wayfinder",
-      "series_order": 10,
-      "skill_slug": "wayfinder",
-      "note": "第9课 grill-me 已于 2026-12-04 核验上线。下一课按说明页三种 grilling 入口对照表，在 grill-with-docs 已讲过后进入 wayfinder。总览页推荐名单与说明页对照表不一致时跟说明页。"
+      "next": "https://www.aihero.dev/skills-domain-modeling",
+      "next_cursor": "https://www.aihero.dev/skills-domain-modeling",
+      "series_order": 11,
+      "skill_slug": "domain-modeling",
+      "note": "第10课 wayfinder 已于 2026-12-05 核验上线。下一课按说明页 Where it fits 中 wayfinder 调度的同伴技能，进入尚未单讲的 domain-modeling。总览页推荐名单与说明页不一致时跟说明页。"
     }
   },
   "entry_schema": {
