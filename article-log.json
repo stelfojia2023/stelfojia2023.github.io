@@ -474,7 +474,7 @@
       "title": "沙箱留在原环境里，先收文件和网络",
       "url": "https://stelfojia2023.github.io/2026/12/06/ai-codex-sandbox/",
       "source": "https://openai.com/index/inside-the-codex-sandbox/",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -487,7 +487,7 @@
       "title": "才胜德，他就被叫做小人",
       "url": "https://stelfojia2023.github.io/2026/12/06/tongjian-cai-sheng-de/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "又何失人之足患哉",
       "next_start": "三家分智氏之田",
       "series_order": null,
@@ -500,7 +500,7 @@
       "title": "第11经：因和缘无常，所生的色怎会常",
       "url": "https://stelfojia2023.github.io/2026/12/06/agama-sa11-impermanent-causes/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第11经 p.2a21–2b03，至「歡喜奉行」",
       "next_start": "T02n0099 第12经 p.2b04「色無常，若因、若緣生諸色者」",
       "series_order": null,
@@ -513,7 +513,7 @@
       "title": "第11课：词冲突了就停，当场写进词汇表",
       "url": "https://stelfojia2023.github.io/2026/12/06/matt-domain-modeling/",
       "source": "https://www.aihero.dev/skills-domain-modeling",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 11,
@@ -524,26 +524,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-05 已核验上线《评测要把终态和轨迹分开看》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-06 已核验上线《沙箱留在原环境里，先收文件和网络》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "臣光曰：智伯之亡也，才勝德也",
-      "next_start": "臣光曰：智伯之亡也，才勝德也",
-      "read_until": "唯輔果在",
-      "note": "2026-12-05 已核验上线，读到「唯輔果在」。下篇从「臣光曰：智伯之亡也，才勝德也」接。"
+      "next": "三家分智氏之田",
+      "next_start": "三家分智氏之田",
+      "read_until": "又何失人之足患哉",
+      "note": "2026-12-06 已核验上线，读到「又何失人之足患哉」。下篇从「三家分智氏之田」接。"
     },
     "agama": {
-      "next": "T02n0099 第11经 p.2a21「色無常，若因、若緣生諸色者」",
-      "next_start": "T02n0099 第11经 p.2a21「色無常，若因、若緣生諸色者」",
-      "read_until": "T02n0099 第10经 p.2a12–2a20，至「歡喜奉行」",
-      "note": "2026-12-05 已核验上线第10经。下一天从第11经 p.2a21 接。本经色句与五蕴句都用「真實觀」「即非我所」；不要把第9经的「真實正觀」「亦非我所」或厌离句补进第10经。"
+      "next": "T02n0099 第12经 p.2b04「色無常，若因、若緣生諸色者」",
+      "next_start": "T02n0099 第12经 p.2b04「色無常，若因、若緣生諸色者」",
+      "read_until": "T02n0099 第11经 p.2a21–2b03，至「歡喜奉行」",
+      "note": "2026-12-06 已核验上线第11经。下一天从第12经 p.2b04 接。本经用「則是苦」「則非我」「則非我所」，没有「真實觀」；厌离句是「厭者不樂，不樂則解脫，解脫知見」。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」补进第12经，也不要把第11经的「厭者不樂」「解脫知見」补进第12经。第12经因缘句之后作「如是，比丘！色無常」，并收「名真實觀」「於色解脫」。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-domain-modeling",
-      "next_cursor": "https://www.aihero.dev/skills-domain-modeling",
-      "series_order": 11,
-      "skill_slug": "domain-modeling",
-      "note": "第10课 wayfinder 已于 2026-12-05 核验上线。下一课按说明页 Where it fits 中 wayfinder 调度的同伴技能，进入尚未单讲的 domain-modeling。总览页推荐名单与说明页不一致时跟说明页。"
+      "next": "https://www.aihero.dev/skills-codebase-design",
+      "next_cursor": "https://www.aihero.dev/skills-codebase-design",
+      "series_order": 12,
+      "skill_slug": "codebase-design",
+      "note": "第11课 domain-modeling 已于 2026-12-06 核验上线。下一课按说明页 Where it fits 的最近同伴，进入尚未单讲的 codebase-design。总览页推荐名单与说明页不一致时跟说明页。"
     }
   },
   "entry_schema": {
