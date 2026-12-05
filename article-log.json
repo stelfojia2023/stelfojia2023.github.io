@@ -467,6 +467,58 @@
       "series_order": 10,
       "skill_slug": "wayfinder",
       "next_cursor": "https://www.aihero.dev/skills-domain-modeling"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "ai",
+      "title": "沙箱留在原环境里，先收文件和网络",
+      "url": "https://stelfojia2023.github.io/2026/12/06/ai-codex-sandbox/",
+      "source": "https://openai.com/index/inside-the-codex-sandbox/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tongjian",
+      "title": "才胜德，他就被叫做小人",
+      "url": "https://stelfojia2023.github.io/2026/12/06/tongjian-cai-sheng-de/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "又何失人之足患哉",
+      "next_start": "三家分智氏之田",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-06",
+      "category": "agama",
+      "title": "第11经：因和缘无常，所生的色怎会常",
+      "url": "https://stelfojia2023.github.io/2026/12/06/agama-sa11-impermanent-causes/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第11经 p.2a21–2b03，至「歡喜奉行」",
+      "next_start": "T02n0099 第12经 p.2b04「色無常，若因、若緣生諸色者」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-06",
+      "category": "matt",
+      "title": "第11课：词冲突了就停，当场写进词汇表",
+      "url": "https://stelfojia2023.github.io/2026/12/06/matt-domain-modeling/",
+      "source": "https://www.aihero.dev/skills-domain-modeling",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 11,
+      "skill_slug": "domain-modeling",
+      "next_cursor": "https://www.aihero.dev/skills-codebase-design"
     }
   ],
   "cursors": {
