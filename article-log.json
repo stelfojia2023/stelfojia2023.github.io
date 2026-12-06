@@ -526,7 +526,7 @@
       "title": "迁移活系统，先让线上当核对器",
       "url": "https://stelfojia2023.github.io/2026/12/07/ai-messages-api-rust/",
       "source": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -539,7 +539,7 @@
       "title": "既已做了臣，再求杀就是二心",
       "url": "https://stelfojia2023.github.io/2026/12/07/tongjian-yurang-two-hearts/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "遂殺之",
       "next_start": "襄子為伯魯之不立也",
       "series_order": null,
@@ -552,7 +552,7 @@
       "title": "第12经：这样观的，名叫真实观",
       "url": "https://stelfojia2023.github.io/2026/12/07/agama-sa12-true-contemplation/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第12经 p.2b04–2b14，至「歡喜奉行」",
       "next_start": "T02n0099 第13经 p.2b15「若眾生於色不味者，則不染於色」",
       "series_order": null,
@@ -565,7 +565,7 @@
       "title": "第12课：它只给词，不替你开一轮设计",
       "url": "https://stelfojia2023.github.io/2026/12/07/matt-codebase-design/",
       "source": "https://www.aihero.dev/skills-codebase-design",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 12,
@@ -576,26 +576,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-06 已核验上线《沙箱留在原环境里，先收文件和网络》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-07 已核验上线《迁移活系统，先让线上当核对器》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "三家分智氏之田",
-      "next_start": "三家分智氏之田",
-      "read_until": "又何失人之足患哉",
-      "note": "2026-12-06 已核验上线，读到「又何失人之足患哉」。下篇从「三家分智氏之田」接。"
+      "next": "襄子為伯魯之不立也",
+      "next_start": "襄子為伯魯之不立也",
+      "read_until": "遂殺之",
+      "note": "2026-12-07 已核验上线，读到「遂殺之」。下篇从「襄子為伯魯之不立也」接。"
     },
     "agama": {
-      "next": "T02n0099 第12经 p.2b04「色無常，若因、若緣生諸色者」",
-      "next_start": "T02n0099 第12经 p.2b04「色無常，若因、若緣生諸色者」",
-      "read_until": "T02n0099 第11经 p.2a21–2b03，至「歡喜奉行」",
-      "note": "2026-12-06 已核验上线第11经。下一天从第12经 p.2b04 接。本经用「則是苦」「則非我」「則非我所」，没有「真實觀」；厌离句是「厭者不樂，不樂則解脫，解脫知見」。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」补进第12经，也不要把第11经的「厭者不樂」「解脫知見」补进第12经。第12经因缘句之后作「如是，比丘！色無常」，并收「名真實觀」「於色解脫」。"
+      "next": "T02n0099 第13经 p.2b15「若眾生於色不味者，則不染於色」",
+      "next_start": "T02n0099 第13经 p.2b15「若眾生於色不味者，則不染於色」",
+      "read_until": "T02n0099 第12经 p.2b04–2b14，至「歡喜奉行」",
+      "note": "2026-12-07 已核验上线第12经。下一天从第13经 p.2b15 接。本经因缘句之后作「如是，比丘！色無常」，并收「名真實觀」「於色解脫」「我說是等為解脫」。大正藏作「真實觀」；宋元明带星号处作「真實正」，不要把「正」补进正文。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」或第11经的「厭者不樂」「解脫知見」补进第13经，除非第13经自己的文字里有。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-codebase-design",
-      "next_cursor": "https://www.aihero.dev/skills-codebase-design",
-      "series_order": 12,
-      "skill_slug": "codebase-design",
-      "note": "第11课 domain-modeling 已于 2026-12-06 核验上线。下一课按说明页 Where it fits 的最近同伴，进入尚未单讲的 codebase-design。总览页推荐名单与说明页不一致时跟说明页。"
+      "next": "https://www.aihero.dev/skills-improve-codebase-architecture",
+      "next_cursor": "https://www.aihero.dev/skills-improve-codebase-architecture",
+      "series_order": 13,
+      "skill_slug": "improve-codebase-architecture",
+      "note": "第12课 codebase-design 已于 2026-12-07 核验上线。下一课按说明页 Where it fits：最近同伴 domain-modeling 已讲过，另一项尚未单讲的是 improve-codebase-architecture。总览页推荐名单与说明页不一致时跟说明页。"
     }
   },
   "entry_schema": {
