@@ -519,6 +519,58 @@
       "series_order": 11,
       "skill_slug": "domain-modeling",
       "next_cursor": "https://www.aihero.dev/skills-codebase-design"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai",
+      "title": "迁移活系统，先让线上当核对器",
+      "url": "https://stelfojia2023.github.io/2026/12/07/ai-messages-api-rust/",
+      "source": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tongjian",
+      "title": "既已做了臣，再求杀就是二心",
+      "url": "https://stelfojia2023.github.io/2026/12/07/tongjian-yurang-two-hearts/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "遂殺之",
+      "next_start": "襄子為伯魯之不立也",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-07",
+      "category": "agama",
+      "title": "第12经：这样观的，名叫真实观",
+      "url": "https://stelfojia2023.github.io/2026/12/07/agama-sa12-true-contemplation/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第12经 p.2b04–2b14，至「歡喜奉行」",
+      "next_start": "T02n0099 第13经 p.2b15「若眾生於色不味者，則不染於色」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-07",
+      "category": "matt",
+      "title": "第12课：它只给词，不替你开一轮设计",
+      "url": "https://stelfojia2023.github.io/2026/12/07/matt-codebase-design/",
+      "source": "https://www.aihero.dev/skills-codebase-design",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 12,
+      "skill_slug": "codebase-design",
+      "next_cursor": "https://www.aihero.dev/skills-improve-codebase-architecture"
     }
   ],
   "cursors": {
