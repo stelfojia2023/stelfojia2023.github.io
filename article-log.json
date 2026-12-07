@@ -571,6 +571,58 @@
       "series_order": 12,
       "skill_slug": "codebase-design",
       "next_cursor": "https://www.aihero.dev/skills-improve-codebase-architecture"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai",
+      "title": "技能写进仓库，再让 AGENTS.md 强制调用",
+      "url": "https://stelfojia2023.github.io/2026/12/08/ai-skills-oss-maintenance/",
+      "source": "https://developers.openai.com/blog/skills-agents-sdk",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-08",
+      "category": "tongjian",
+      "title": "伯鲁不立，后人又争一次",
+      "url": "https://stelfojia2023.github.io/2026/12/08/tongjian-bolu-heir/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "是為景侯",
+      "next_start": "魏文侯以卜子夏、田子方為師",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-08",
+      "category": "agama",
+      "title": "第13经：有味才染，有患才厌",
+      "url": "https://stelfojia2023.github.io/2026/12/08/agama-sa13-taste/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第13经 p.2b15–2c10，至「歡喜奉行」",
+      "next_start": "T02n0099 第14经 p.2c11「我昔於色味有求有行」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-08",
+      "category": "matt",
+      "title": "第13课：先出加深候选，再问你挑哪一张",
+      "url": "https://stelfojia2023.github.io/2026/12/08/matt-improve-codebase-architecture/",
+      "source": "https://www.aihero.dev/skills-improve-codebase-architecture",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 13,
+      "skill_slug": "improve-codebase-architecture",
+      "next_cursor": "https://www.aihero.dev/skills-diagnosing-bugs"
     }
   ],
   "cursors": {
