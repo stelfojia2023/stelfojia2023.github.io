@@ -578,7 +578,7 @@
       "title": "技能写进仓库，再让 AGENTS.md 强制调用",
       "url": "https://stelfojia2023.github.io/2026/12/08/ai-skills-oss-maintenance/",
       "source": "https://developers.openai.com/blog/skills-agents-sdk",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -591,7 +591,7 @@
       "title": "伯鲁不立，后人又争一次",
       "url": "https://stelfojia2023.github.io/2026/12/08/tongjian-bolu-heir/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "是為景侯",
       "next_start": "魏文侯以卜子夏、田子方為師",
       "series_order": null,
@@ -604,7 +604,7 @@
       "title": "第13经：有味才染，有患才厌",
       "url": "https://stelfojia2023.github.io/2026/12/08/agama-sa13-taste/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第13经 p.2b15–2c10，至「歡喜奉行」",
       "next_start": "T02n0099 第14经 p.2c11「我昔於色味有求有行」",
       "series_order": null,
@@ -617,7 +617,7 @@
       "title": "第13课：先出加深候选，再问你挑哪一张",
       "url": "https://stelfojia2023.github.io/2026/12/08/matt-improve-codebase-architecture/",
       "source": "https://www.aihero.dev/skills-improve-codebase-architecture",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 13,
@@ -628,26 +628,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-07 已核验上线《迁移活系统，先让线上当核对器》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-08 已核验上线《技能写进仓库，再让 AGENTS.md 强制调用》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "襄子為伯魯之不立也",
-      "next_start": "襄子為伯魯之不立也",
-      "read_until": "遂殺之",
-      "note": "2026-12-07 已核验上线，读到「遂殺之」。下篇从「襄子為伯魯之不立也」接。"
+      "next": "魏文侯以卜子夏、田子方為師",
+      "next_start": "魏文侯以卜子夏、田子方為師",
+      "read_until": "是為景侯",
+      "note": "2026-12-08 已核验上线，读到「是為景侯」。下篇从「魏文侯以卜子夏、田子方為師」接。"
     },
     "agama": {
-      "next": "T02n0099 第13经 p.2b15「若眾生於色不味者，則不染於色」",
-      "next_start": "T02n0099 第13经 p.2b15「若眾生於色不味者，則不染於色」",
-      "read_until": "T02n0099 第12经 p.2b04–2b14，至「歡喜奉行」",
-      "note": "2026-12-07 已核验上线第12经。下一天从第13经 p.2b15 接。本经因缘句之后作「如是，比丘！色無常」，并收「名真實觀」「於色解脫」「我說是等為解脫」。大正藏作「真實觀」；宋元明带星号处作「真實正」，不要把「正」补进正文。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」或第11经的「厭者不樂」「解脫知見」补进第13经，除非第13经自己的文字里有。"
+      "next": "T02n0099 第14经 p.2c11「我昔於色味有求有行」",
+      "next_start": "T02n0099 第14经 p.2c11「我昔於色味有求有行」",
+      "read_until": "T02n0099 第13经 p.2b15–2c10，至「歡喜奉行」",
+      "note": "2026-12-08 已核验上线第13经。下一天从第14经 p.2c11 接。本经讲味、患、离与如实知，收「得解脫結縛」。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」或第11经的「厭者不樂」「解脫知見」补进第14经，除非第14经自己的文字里有。也不要把第13经的「味是味、患是患、離是離」整句补进第14经，除非第14经自己有。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-improve-codebase-architecture",
-      "next_cursor": "https://www.aihero.dev/skills-improve-codebase-architecture",
-      "series_order": 13,
-      "skill_slug": "improve-codebase-architecture",
-      "note": "第12课 codebase-design 已于 2026-12-07 核验上线。下一课按说明页 Where it fits：最近同伴 domain-modeling 已讲过，另一项尚未单讲的是 improve-codebase-architecture。总览页推荐名单与说明页不一致时跟说明页。"
+      "next": "https://www.aihero.dev/skills-diagnosing-bugs",
+      "next_cursor": "https://www.aihero.dev/skills-diagnosing-bugs",
+      "series_order": 14,
+      "skill_slug": "diagnosing-bugs",
+      "note": "第13课 improve-codebase-architecture 已于 2026-12-08 核验上线。下一课按说明页 Where it fits / 易混邻居：codebase-design、grilling、domain-modeling 已讲过；另一项尚未单讲、并会在没有好缝时送回 deepen 调查的是 diagnosing-bugs。总览页推荐名单与说明页不一致时跟说明页。"
     }
   },
   "entry_schema": {
