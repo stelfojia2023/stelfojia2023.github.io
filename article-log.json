@@ -630,7 +630,7 @@
       "title": "技能管怎么做，壳管真执行，压缩管续跑",
       "url": "https://stelfojia2023.github.io/2026/12/09/ai-skills-shell-compaction/",
       "source": "https://developers.openai.com/blog/skills-shell-tips",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -643,7 +643,7 @@
       "title": "雨天也赴约，两边都不帮打",
       "url": "https://stelfojia2023.github.io/2026/12/09/tongjian-wenhou-promise/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "諸侯莫能與之爭",
       "next_start": "使樂羊伐中山",
       "series_order": null,
@@ -656,7 +656,7 @@
       "title": "第14经：有求有行，才以智慧如实见",
       "url": "https://stelfojia2023.github.io/2026/12/09/agama-sa14-seek-taste/",
       "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第14经 p.2c11–3a03，至「歡喜奉行」",
       "next_start": "T02n0099 第15经 p.3a07「如是我聞」",
       "series_order": null,
@@ -669,7 +669,7 @@
       "title": "第14课：先有变红的命令，再谈假说",
       "url": "https://stelfojia2023.github.io/2026/12/09/matt-diagnosing-bugs/",
       "source": "https://www.aihero.dev/skills-diagnosing-bugs",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 14,
@@ -680,26 +680,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-08 已核验上线《技能写进仓库，再让 AGENTS.md 强制调用》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-09 已核验上线《技能管怎么做，壳管真执行，压缩管续跑》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "魏文侯以卜子夏、田子方為師",
-      "next_start": "魏文侯以卜子夏、田子方為師",
-      "read_until": "是為景侯",
-      "note": "2026-12-08 已核验上线，读到「是為景侯」。下篇从「魏文侯以卜子夏、田子方為師」接。"
+      "next": "使樂羊伐中山",
+      "next_start": "使樂羊伐中山",
+      "read_until": "諸侯莫能與之爭",
+      "note": "2026-12-09 已核验上线，读到「諸侯莫能與之爭」。下篇从「使樂羊伐中山」接。"
     },
     "agama": {
-      "next": "T02n0099 第14经 p.2c11「我昔於色味有求有行」",
-      "next_start": "T02n0099 第14经 p.2c11「我昔於色味有求有行」",
-      "read_until": "T02n0099 第13经 p.2b15–2c10，至「歡喜奉行」",
-      "note": "2026-12-08 已核验上线第13经。下一天从第14经 p.2c11 接。本经讲味、患、离与如实知，收「得解脫結縛」。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」或第11经的「厭者不樂」「解脫知見」补进第14经，除非第14经自己的文字里有。也不要把第13经的「味是味、患是患、離是離」整句补进第14经，除非第14经自己有。"
+      "next": "T02n0099 第15经 p.3a07「如是我聞」",
+      "next_start": "T02n0099 第15经 p.3a07「如是我聞」",
+      "read_until": "T02n0099 第14经 p.2c11–3a03，至「歡喜奉行」",
+      "note": "2026-12-09 已核验上线第14经。下一天从第15经 p.3a07 接。本经讲有求有行、随顺觉、以智慧如实见，收「以脫、以離、以出」。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」或第11经的「厭者不樂」「解脫知見」补进第15经，除非第15经自己的文字里有。也不要把第14经的「有求有行」「隨順覺」整句补进第15经，除非第15经自己有。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-diagnosing-bugs",
-      "next_cursor": "https://www.aihero.dev/skills-diagnosing-bugs",
-      "series_order": 14,
-      "skill_slug": "diagnosing-bugs",
-      "note": "第13课 improve-codebase-architecture 已于 2026-12-08 核验上线。下一课按说明页 Where it fits / 易混邻居：codebase-design、grilling、domain-modeling 已讲过；另一项尚未单讲、并会在没有好缝时送回 deepen 调查的是 diagnosing-bugs。总览页推荐名单与说明页不一致时跟说明页。"
+      "next": "https://www.aihero.dev/skills-triage",
+      "next_cursor": "https://www.aihero.dev/skills-triage",
+      "series_order": 15,
+      "skill_slug": "triage",
+      "note": "第14课 diagnosing-bugs 已于 2026-12-09 核验上线。下一课按说明页 Where it fits / 易混邻居：improve-codebase-architecture、retro 已讲过；另一项尚未单讲、并会在原始报告尚未确认时先走的是 triage。总览页推荐名单与说明页不一致时跟说明页。"
     }
   },
   "entry_schema": {
