@@ -623,6 +623,58 @@
       "series_order": 13,
       "skill_slug": "improve-codebase-architecture",
       "next_cursor": "https://www.aihero.dev/skills-diagnosing-bugs"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ai",
+      "title": "技能管怎么做，壳管真执行，压缩管续跑",
+      "url": "https://stelfojia2023.github.io/2026/12/09/ai-skills-shell-compaction/",
+      "source": "https://developers.openai.com/blog/skills-shell-tips",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-09",
+      "category": "tongjian",
+      "title": "雨天也赴约，两边都不帮打",
+      "url": "https://stelfojia2023.github.io/2026/12/09/tongjian-wenhou-promise/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "諸侯莫能與之爭",
+      "next_start": "使樂羊伐中山",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-09",
+      "category": "agama",
+      "title": "第14经：有求有行，才以智慧如实见",
+      "url": "https://stelfojia2023.github.io/2026/12/09/agama-sa14-seek-taste/",
+      "source": "https://cbetaonline.dila.edu.tw/zh-tw/T02n0099_001",
+      "published": false,
+      "read_until": "T02n0099 第14经 p.2c11–3a03，至「歡喜奉行」",
+      "next_start": "T02n0099 第15经 p.3a07「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-09",
+      "category": "matt",
+      "title": "第14课：先有变红的命令，再谈假说",
+      "url": "https://stelfojia2023.github.io/2026/12/09/matt-diagnosing-bugs/",
+      "source": "https://www.aihero.dev/skills-diagnosing-bugs",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 14,
+      "skill_slug": "diagnosing-bugs",
+      "next_cursor": "https://www.aihero.dev/skills-triage"
     }
   ],
   "cursors": {
