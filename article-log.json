@@ -682,7 +682,7 @@
       "title": "会话留在外面，坏掉的手可以换",
       "url": "https://stelfojia2023.github.io/2026/12/10/ai-managed-agents-interfaces/",
       "source": "https://www.anthropic.com/research/managed-agents",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -695,7 +695,7 @@
       "title": "封给儿子，他说这不叫仁君",
       "url": "https://stelfojia2023.github.io/2026/12/10/tongjian-renzuo-renjun/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "以為上客",
       "next_start": "文侯與田子方飲",
       "series_order": null,
@@ -708,7 +708,7 @@
       "title": "第15经：跟着使走，就被取绑住",
       "url": "https://stelfojia2023.github.io/2026/12/10/agama-sa15-driven-binding/",
       "source": "https://suttacentral.net/sa15/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第15经 p.3a07–3b13，至「心得解脫」",
       "next_start": "T02n0099 第16经 p.3b15「如是我聞」",
       "series_order": null,
@@ -721,7 +721,7 @@
       "title": "第15课：先把建议放下，你点头才改标签",
       "url": "https://stelfojia2023.github.io/2026/12/10/matt-triage/",
       "source": "https://www.aihero.dev/skills-triage",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 15,
@@ -732,26 +732,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-09 已核验上线《技能管怎么做，壳管真执行，压缩管续跑》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-10 已核验上线《会话留在外面，坏掉的手可以换》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "使樂羊伐中山",
-      "next_start": "使樂羊伐中山",
-      "read_until": "諸侯莫能與之爭",
-      "note": "2026-12-09 已核验上线，读到「諸侯莫能與之爭」。下篇从「使樂羊伐中山」接。"
+      "next": "文侯與田子方飲",
+      "next_start": "文侯與田子方飲",
+      "read_until": "以為上客",
+      "note": "2026-12-10 已核验上线，读到「以為上客」。下篇从「文侯與田子方飲」接。那是钟声左高，田子方说君明乐官、不明乐音。不要把封中山、任座或翟璜的句子倒进下篇，除非下篇自己的文字里有。"
     },
     "agama": {
-      "next": "T02n0099 第15经 p.3a07「如是我聞」",
-      "next_start": "T02n0099 第15经 p.3a07「如是我聞」",
-      "read_until": "T02n0099 第14经 p.2c11–3a03，至「歡喜奉行」",
-      "note": "2026-12-09 已核验上线第14经。下一天从第15经 p.3a07 接。本经讲有求有行、随顺觉、以智慧如实见，收「以脫、以離、以出」。不要把第9经的「真實正觀」「厭故不樂」「解脫者真實智生」或第11经的「厭者不樂」「解脫知見」补进第15经，除非第15经自己的文字里有。也不要把第14经的「有求有行」「隨順覺」整句补进第15经，除非第15经自己有。"
+      "next": "T02n0099 第16经 p.3b15「如是我聞」",
+      "next_start": "T02n0099 第16经 p.3b15「如是我聞」",
+      "read_until": "T02n0099 第15经 p.3a07–3b13，至「心得解脫」",
+      "note": "2026-12-10 已核验上线第15经。下一天从第16经 p.3b15 接。第15经佛的短句作「若隨死者」，不要改成「若隨使死者」。第16经的差别是「增諸數／不增諸數」。不要把第15经的「為取所縛」「於取解脫」「即成羅漢」整句补进第16经，除非第16经自己有。也不要把第14经的「有求有行」「隨順覺」补进第16经。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-triage",
-      "next_cursor": "https://www.aihero.dev/skills-triage",
-      "series_order": 15,
-      "skill_slug": "triage",
-      "note": "第14课 diagnosing-bugs 已于 2026-12-09 核验上线。下一课按说明页 Where it fits / 易混邻居：improve-codebase-architecture、retro 已讲过；另一项尚未单讲、并会在原始报告尚未确认时先走的是 triage。总览页推荐名单与说明页不一致时跟说明页。"
+      "next": "https://www.aihero.dev/skills-wizard",
+      "next_cursor": "https://www.aihero.dev/skills-wizard",
+      "series_order": 16,
+      "skill_slug": "wizard",
+      "note": "第15课 triage 已于 2026-12-10 核验上线。下一课按 https://www.aihero.dev/skills 的 Engineering 栏顺序：triage 之后是 wizard，再是 implement-spec。Shaping 栏里尚未单讲的 prototype、research 排在 improve-codebase-architecture 之前；已核验游标已经走到 triage，不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
     }
   },
   "entry_schema": {
