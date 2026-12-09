@@ -675,6 +675,58 @@
       "series_order": 14,
       "skill_slug": "diagnosing-bugs",
       "next_cursor": "https://www.aihero.dev/skills-triage"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ai",
+      "title": "会话留在外面，坏掉的手可以换",
+      "url": "https://stelfojia2023.github.io/2026/12/10/ai-managed-agents-interfaces/",
+      "source": "https://www.anthropic.com/research/managed-agents",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tongjian",
+      "title": "封给儿子，他说这不叫仁君",
+      "url": "https://stelfojia2023.github.io/2026/12/10/tongjian-renzuo-renjun/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "以為上客",
+      "next_start": "文侯與田子方飲",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-10",
+      "category": "agama",
+      "title": "第15经：跟着使走，就被取绑住",
+      "url": "https://stelfojia2023.github.io/2026/12/10/agama-sa15-driven-binding/",
+      "source": "https://suttacentral.net/sa15/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第15经 p.3a07–3b13，至「心得解脫」",
+      "next_start": "T02n0099 第16经 p.3b15「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-10",
+      "category": "matt",
+      "title": "第15课：先把建议放下，你点头才改标签",
+      "url": "https://stelfojia2023.github.io/2026/12/10/matt-triage/",
+      "source": "https://www.aihero.dev/skills-triage",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 15,
+      "skill_slug": "triage",
+      "next_cursor": "https://www.aihero.dev/skills-wizard"
     }
   ],
   "cursors": {
