@@ -734,7 +734,7 @@
       "title": "记忆是可改的笔记，历史是旧会话原文",
       "url": "https://stelfojia2023.github.io/2026/12/11/ai-memory-and-history-stores/",
       "source": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -747,7 +747,7 @@
       "title": "钟声左高，他说要明乐官",
       "url": "https://stelfojia2023.github.io/2026/12/11/tongjian-zhongsheng-yueguan/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "文侯曰：「善。」",
       "next_start": "子擊出，遭田子方於道",
       "series_order": null,
@@ -760,7 +760,7 @@
       "title": "第16经：跟着使走，就增加诸数",
       "url": "https://stelfojia2023.github.io/2026/12/11/agama-sa16-increase-count/",
       "source": "https://suttacentral.net/sa16/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第16经 p.3b15–3b27，至「心得解脫」",
       "next_start": "T02n0099 第17经 p.3b29「如是我聞」",
       "series_order": null,
@@ -773,7 +773,7 @@
       "title": "第16课：脚本你自己跑，代理只写到交接",
       "url": "https://stelfojia2023.github.io/2026/12/11/matt-wizard/",
       "source": "https://www.aihero.dev/skills-wizard",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 16,
@@ -784,26 +784,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-10 已核验上线《会话留在外面，坏掉的手可以换》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-11 已核验上线《记忆是可改的笔记，历史是旧会话原文》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "文侯與田子方飲",
-      "next_start": "文侯與田子方飲",
-      "read_until": "以為上客",
-      "note": "2026-12-10 已核验上线，读到「以為上客」。下篇从「文侯與田子方飲」接。那是钟声左高，田子方说君明乐官、不明乐音。不要把封中山、任座或翟璜的句子倒进下篇，除非下篇自己的文字里有。"
+      "next": "子擊出，遭田子方於道",
+      "next_start": "子擊出，遭田子方於道",
+      "read_until": "文侯曰：「善。」",
+      "note": "2026-12-11 已核验上线，读到「文侯曰：「善。」」。下篇从「子擊出，遭田子方於道」接。那是击下车伏谒，田子方不为礼，并说到富贵者、贫贱者谁敢骄人。不要把钟声左高或「善」倒进下篇，除非下篇自己的文字里有。也不要把李克论相的句子倒进下篇。"
     },
     "agama": {
-      "next": "T02n0099 第16经 p.3b15「如是我聞」",
-      "next_start": "T02n0099 第16经 p.3b15「如是我聞」",
-      "read_until": "T02n0099 第15经 p.3a07–3b13，至「心得解脫」",
-      "note": "2026-12-10 已核验上线第15经。下一天从第16经 p.3b15 接。第15经佛的短句作「若隨死者」，不要改成「若隨使死者」。第16经的差别是「增諸數／不增諸數」。不要把第15经的「為取所縛」「於取解脫」「即成羅漢」整句补进第16经，除非第16经自己有。也不要把第14经的「有求有行」「隨順覺」补进第16经。"
+      "next": "T02n0099 第17经 p.3b29「如是我聞」",
+      "next_start": "T02n0099 第17经 p.3b29「如是我聞」",
+      "read_until": "T02n0099 第16经 p.3b15–3b27，至「心得解脫」",
+      "note": "2026-12-11 已核验上线第16经。下一天从第17经 p.3b29 接。第16经的差别是「增諸數／不增諸數」。不要把第15经的「為取所縛」「於取解脫」「即成羅漢」整句补进第16经，除非第16经自己有。也不要把第14经的「有求有行」「隨順覺」补进第16经。第17经的短句是「非汝所應之法，宜速斷除」。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-wizard",
-      "next_cursor": "https://www.aihero.dev/skills-wizard",
-      "series_order": 16,
-      "skill_slug": "wizard",
-      "note": "第15课 triage 已于 2026-12-10 核验上线。下一课按 https://www.aihero.dev/skills 的 Engineering 栏顺序：triage 之后是 wizard，再是 implement-spec。Shaping 栏里尚未单讲的 prototype、research 排在 improve-codebase-architecture 之前；已核验游标已经走到 triage，不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
+      "next": "https://www.aihero.dev/skills-implement-spec",
+      "next_cursor": "https://www.aihero.dev/skills-implement-spec",
+      "series_order": 17,
+      "skill_slug": "implement-spec",
+      "note": "第16课 wizard 已于 2026-12-11 核验上线。下一课按 https://www.aihero.dev/skills 的 Engineering 栏顺序：wizard 之后是 implement-spec。Shaping 栏里尚未单讲的 prototype、research 排在 improve-codebase-architecture 之前；已核验游标已经走到 wizard，不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
     }
   },
   "entry_schema": {
