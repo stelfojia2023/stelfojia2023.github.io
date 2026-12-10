@@ -727,6 +727,58 @@
       "series_order": 15,
       "skill_slug": "triage",
       "next_cursor": "https://www.aihero.dev/skills-wizard"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai",
+      "title": "记忆是可改的笔记，历史是旧会话原文",
+      "url": "https://stelfojia2023.github.io/2026/12/11/ai-memory-and-history-stores/",
+      "source": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tongjian",
+      "title": "钟声左高，他说要明乐官",
+      "url": "https://stelfojia2023.github.io/2026/12/11/tongjian-zhongsheng-yueguan/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "文侯曰：「善。」",
+      "next_start": "子擊出，遭田子方於道",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-11",
+      "category": "agama",
+      "title": "第16经：跟着使走，就增加诸数",
+      "url": "https://stelfojia2023.github.io/2026/12/11/agama-sa16-increase-count/",
+      "source": "https://suttacentral.net/sa16/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第16经 p.3b15–3b27，至「心得解脫」",
+      "next_start": "T02n0099 第17经 p.3b29「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-11",
+      "category": "matt",
+      "title": "第16课：脚本你自己跑，代理只写到交接",
+      "url": "https://stelfojia2023.github.io/2026/12/11/matt-wizard/",
+      "source": "https://www.aihero.dev/skills-wizard",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 16,
+      "skill_slug": "wizard",
+      "next_cursor": "https://www.aihero.dev/skills-implement-spec"
     }
   ],
   "cursors": {
