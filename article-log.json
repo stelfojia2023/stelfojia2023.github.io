@@ -779,6 +779,58 @@
       "series_order": 16,
       "skill_slug": "wizard",
       "next_cursor": "https://www.aihero.dev/skills-implement-spec"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "ai",
+      "title": "命令由模型提，执行留给容器",
+      "url": "https://stelfojia2023.github.io/2026/12/12/ai-responses-api-computer/",
+      "source": "https://openai.com/index/equip-responses-api-computer-environment/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-12",
+      "category": "tongjian",
+      "title": "富贵敢骄人吗，他说贫贱才敢",
+      "url": "https://stelfojia2023.github.io/2026/12/12/tongjian-zijii-tianzifang/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "子擊乃謝之",
+      "next_start": "文侯謂李克曰",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-12",
+      "category": "agama",
+      "title": "第17经：非汝所应，宜速断除",
+      "url": "https://stelfojia2023.github.io/2026/12/12/agama-sa17-not-yours/",
+      "source": "https://suttacentral.net/sa17/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第17经 p.3b29–3c27，至「心得解脫」",
+      "next_start": "T02n0099 第18经 p.3c29「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-12",
+      "category": "matt",
+      "title": "第17课：整份规格一次建造，用任务图并行",
+      "url": "https://stelfojia2023.github.io/2026/12/12/matt-implement-spec/",
+      "source": "https://www.aihero.dev/skills-implement-spec",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 17,
+      "skill_slug": "implement-spec",
+      "next_cursor": "https://www.aihero.dev/skills-handoff"
     }
   ],
   "cursors": {
