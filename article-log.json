@@ -831,6 +831,58 @@
       "series_order": 17,
       "skill_slug": "implement-spec",
       "next_cursor": "https://www.aihero.dev/skills-handoff"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "ai",
+      "title": "批准会疲劳，边界要写在环境上",
+      "url": "https://stelfojia2023.github.io/2026/12/13/ai-contain-claude/",
+      "source": "https://www.anthropic.com/research/how-we-contain-claude",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-13",
+      "category": "tongjian",
+      "title": "进了五个人，他说比的不是这个",
+      "url": "https://stelfojia2023.github.io/2026/12/13/tongjian-like-wushi/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "願卒為弟子",
+      "next_start": "吳起者，衛人",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-13",
+      "category": "agama",
+      "title": "第18经：亦非余人所应，宜速除断",
+      "url": "https://stelfojia2023.github.io/2026/12/13/agama-sa18-not-others/",
+      "source": "https://suttacentral.net/sa18/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第18经 p.3c29–4a27，至「成阿羅漢」",
+      "next_start": "T02n0099 第19经 p.4a29「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-13",
+      "category": "matt",
+      "title": "第18课：要搬走，才写成一份临时交接",
+      "url": "https://stelfojia2023.github.io/2026/12/13/matt-handoff/",
+      "source": "https://www.aihero.dev/skills-handoff",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 18,
+      "skill_slug": "handoff",
+      "next_cursor": "https://www.aihero.dev/skills-to-questionnaire"
     }
   ],
   "cursors": {
