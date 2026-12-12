@@ -838,7 +838,7 @@
       "title": "批准会疲劳，边界要写在环境上",
       "url": "https://stelfojia2023.github.io/2026/12/13/ai-contain-claude/",
       "source": "https://www.anthropic.com/research/how-we-contain-claude",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -851,7 +851,7 @@
       "title": "进了五个人，他说比的不是这个",
       "url": "https://stelfojia2023.github.io/2026/12/13/tongjian-like-wushi/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "願卒為弟子",
       "next_start": "吳起者，衛人",
       "series_order": null,
@@ -864,7 +864,7 @@
       "title": "第18经：亦非余人所应，宜速除断",
       "url": "https://stelfojia2023.github.io/2026/12/13/agama-sa18-not-others/",
       "source": "https://suttacentral.net/sa18/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第18经 p.3c29–4a27，至「成阿羅漢」",
       "next_start": "T02n0099 第19经 p.4a29「如是我聞」",
       "series_order": null,
@@ -877,7 +877,7 @@
       "title": "第18课：要搬走，才写成一份临时交接",
       "url": "https://stelfojia2023.github.io/2026/12/13/matt-handoff/",
       "source": "https://www.aihero.dev/skills-handoff",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 18,
@@ -888,26 +888,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-12 已核验上线《命令由模型提，执行留给容器》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-13 已核验上线《批准会疲劳，边界要写在环境上》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "文侯謂李克曰",
-      "next_start": "文侯謂李克曰",
-      "read_until": "子擊乃謝之",
-      "note": "2026-12-12 已核验上线，读到「子擊乃謝之」。下篇从「文侯謂李克曰」接。那是文侯问相，李克说出五视，后见翟璜，说到魏成与翟璜。不要把子击路遇田子方或「谢之」倒进下篇，除非下篇自己的文字里有。也不要把钟声左高倒进下篇。"
+      "next": "吳起者，衛人",
+      "next_start": "吳起者，衛人",
+      "read_until": "願卒為弟子",
+      "note": "2026-12-13 已核验上线，读到「願卒為弟子」。下篇从「吳起者，衛人」接。那是吴起在鲁、归魏、为将，以及卒母哭子。不要把文侯问相、五视或翟璜认错倒进下篇，除非下篇自己的文字里有。也不要把子击谢之倒进下篇。"
     },
     "agama": {
-      "next": "T02n0099 第18经 p.3c29「如是我聞」",
-      "next_start": "T02n0099 第18经 p.3c29「如是我聞」",
-      "read_until": "T02n0099 第17经 p.3b29–3c27，至「心得解脫」",
-      "note": "2026-12-12 已核验上线第17经。下一天从第18经 p.3c29 接。第17经的短句是「非汝所應之法，宜速斷除」。不要把第16经的「增諸數／不增諸數」补进第17经，除非第17经自己有。也不要把第15经的「為取所縛」「於取解脫」补进第17经。第18经的短句多出「亦非餘人所應」。"
+      "next": "T02n0099 第19经 p.4a29「如是我聞」",
+      "next_start": "T02n0099 第19经 p.4a29「如是我聞」",
+      "read_until": "T02n0099 第18经 p.3c29–4a27，至「成阿羅漢」",
+      "note": "2026-12-13 已核验上线第18经。下一天从第19经 p.4a29 接。第18经的短句是「若非汝所應，亦非餘人所應，此法宜速除斷」，广解有「非我」。不要把第17经的「非汝所應之法，宜速斷除」整句补进第18经，除非第18经自己有。也不要把第16经的「增諸數」或第15经的「為取所縛」补进第18经。第19经的短句是「結所繫法宜速除斷」。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-handoff",
-      "next_cursor": "https://www.aihero.dev/skills-handoff",
-      "series_order": 18,
-      "skill_slug": "handoff",
-      "note": "第17课 implement-spec 已于 2026-12-12 核验上线。Engineering 栏在 implement-spec 处印完。下一课按 https://www.aihero.dev/skills 的 Productivity 栏顺序：grill-me 已讲过，尚未单讲的下一项是 handoff。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
+      "next": "https://www.aihero.dev/skills-to-questionnaire",
+      "next_cursor": "https://www.aihero.dev/skills-to-questionnaire",
+      "series_order": 19,
+      "skill_slug": "to-questionnaire",
+      "note": "第18课 handoff 已于 2026-12-13 核验上线。下一课按 https://www.aihero.dev/skills 的 Productivity 栏顺序：handoff 之后是 to-questionnaire。grill-me 已讲过。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
     }
   },
   "entry_schema": {
