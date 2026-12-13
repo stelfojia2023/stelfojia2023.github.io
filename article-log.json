@@ -883,6 +883,58 @@
       "series_order": 18,
       "skill_slug": "handoff",
       "next_cursor": "https://www.aihero.dev/skills-to-questionnaire"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai",
+      "title": "技能描述要短，边界也要跟着模型改",
+      "url": "https://stelfojia2023.github.io/2026/12/14/ai-skills-prompts-astra/",
+      "source": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-14",
+      "category": "tongjian",
+      "title": "吮了疮，母亲却哭了",
+      "url": "https://stelfojia2023.github.io/2026/12/14/tongjian-wuqi-suck-wound/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "是以哭之。",
+      "next_start": "燕湣公薨，子僖公立",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-14",
+      "category": "agama",
+      "title": "第19经：结所系法，宜速除断",
+      "url": "https://stelfojia2023.github.io/2026/12/14/agama-sa19-fetter-binding/",
+      "source": "https://suttacentral.net/sa19/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第19经 p.4a29–4b24，至「成阿羅漢」",
+      "next_start": "T02n0099 第20经 p.4b26「染經亦如是說」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-14",
+      "category": "matt",
+      "title": "第19课：答案在别人脑子里，就写成问卷",
+      "url": "https://stelfojia2023.github.io/2026/12/14/matt-to-questionnaire/",
+      "source": "https://www.aihero.dev/skills-to-questionnaire",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 19,
+      "skill_slug": "to-questionnaire",
+      "next_cursor": "https://www.aihero.dev/skills-teach"
     }
   ],
   "cursors": {
