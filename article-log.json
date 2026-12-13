@@ -890,7 +890,7 @@
       "title": "技能描述要短，边界也要跟着模型改",
       "url": "https://stelfojia2023.github.io/2026/12/14/ai-skills-prompts-astra/",
       "source": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -903,7 +903,7 @@
       "title": "吮了疮，母亲却哭了",
       "url": "https://stelfojia2023.github.io/2026/12/14/tongjian-wuqi-suck-wound/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "是以哭之。",
       "next_start": "燕湣公薨，子僖公立",
       "series_order": null,
@@ -916,7 +916,7 @@
       "title": "第19经：结所系法，宜速除断",
       "url": "https://stelfojia2023.github.io/2026/12/14/agama-sa19-fetter-binding/",
       "source": "https://suttacentral.net/sa19/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第19经 p.4a29–4b24，至「成阿羅漢」",
       "next_start": "T02n0099 第20经 p.4b26「染經亦如是說」",
       "series_order": null,
@@ -929,7 +929,7 @@
       "title": "第19课：答案在别人脑子里，就写成问卷",
       "url": "https://stelfojia2023.github.io/2026/12/14/matt-to-questionnaire/",
       "source": "https://www.aihero.dev/skills-to-questionnaire",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 19,
@@ -940,26 +940,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-13 已核验上线《批准会疲劳，边界要写在环境上》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-14 已核验上线《技能描述要短，边界也要跟着模型改》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "吳起者，衛人",
-      "next_start": "吳起者，衛人",
-      "read_until": "願卒為弟子",
-      "note": "2026-12-13 已核验上线，读到「願卒為弟子」。下篇从「吳起者，衛人」接。那是吴起在鲁、归魏、为将，以及卒母哭子。不要把文侯问相、五视或翟璜认错倒进下篇，除非下篇自己的文字里有。也不要把子击谢之倒进下篇。"
+      "next": "燕湣公薨，子僖公立",
+      "next_start": "燕湣公薨，子僖公立",
+      "read_until": "是以哭之。",
+      "note": "2026-12-14 已核验上线，读到「是以哭之」。下篇从「燕湣公薨，子僖公立」接。那是另一条纪事。不要把吴起吮疮、卒母哭子倒进下篇，除非下篇自己的文字里有。也不要把后文与田文论功倒进下篇。"
     },
     "agama": {
-      "next": "T02n0099 第19经 p.4a29「如是我聞」",
-      "next_start": "T02n0099 第19经 p.4a29「如是我聞」",
-      "read_until": "T02n0099 第18经 p.3c29–4a27，至「成阿羅漢」",
-      "note": "2026-12-13 已核验上线第18经。下一天从第19经 p.4a29 接。第18经的短句是「若非汝所應，亦非餘人所應，此法宜速除斷」，广解有「非我」。不要把第17经的「非汝所應之法，宜速斷除」整句补进第18经，除非第18经自己有。也不要把第16经的「增諸數」或第15经的「為取所縛」补进第18经。第19经的短句是「結所繫法宜速除斷」。"
+      "next": "T02n0099 第20经 p.4b26「染經亦如是說」",
+      "next_start": "T02n0099 第20经 p.4b26「染經亦如是說」",
+      "read_until": "T02n0099 第19经 p.4a29–4b24，至「成阿羅漢」",
+      "note": "2026-12-14 已核验上线第19经。下一天从第20经 p.4b26 接。第19经的短句是「結所繫法宜速除斷」，广解是「色是結所繫法」。不要把第18经的「若非汝所應，亦非餘人所應」整句补进第19经，除非第19经自己有。第20经正文起句是「染經亦如是說」，不是「如是我聞」。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-to-questionnaire",
-      "next_cursor": "https://www.aihero.dev/skills-to-questionnaire",
-      "series_order": 19,
-      "skill_slug": "to-questionnaire",
-      "note": "第18课 handoff 已于 2026-12-13 核验上线。下一课按 https://www.aihero.dev/skills 的 Productivity 栏顺序：handoff 之后是 to-questionnaire。grill-me 已讲过。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
+      "next": "https://www.aihero.dev/skills-teach",
+      "next_cursor": "https://www.aihero.dev/skills-teach",
+      "series_order": 20,
+      "skill_slug": "teach",
+      "note": "第19课 to-questionnaire 已于 2026-12-14 核验上线。下一课按 https://www.aihero.dev/skills 的 Productivity 栏顺序：to-questionnaire 之后是 teach。grill-me、handoff 已讲过。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
     }
   },
   "entry_schema": {
