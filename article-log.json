@@ -935,6 +935,58 @@
       "series_order": 19,
       "skill_slug": "to-questionnaire",
       "next_cursor": "https://www.aihero.dev/skills-teach"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "ai",
+      "title": "加速是锯齿形的，人和代理仍要一起干",
+      "url": "https://stelfojia2023.github.io/2026/12/15/ai-research-acceleration-jagged/",
+      "source": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tongjian",
+      "title": "湣公死了，僖公就立了",
+      "url": "https://stelfojia2023.github.io/2026/12/15/tongjian-yan-min-xi/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "子僖公立。",
+      "next_start": "王崩，子安王驕立",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-15",
+      "category": "agama",
+      "title": "第20经：染经，也是同样的说法",
+      "url": "https://stelfojia2023.github.io/2026/12/15/agama-sa20-ran-jing/",
+      "source": "https://suttacentral.net/sa20/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第20经 p.4b26，至「染經亦如是說。」",
+      "next_start": "T02n0099 第21经 p.4b27「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-15",
+      "category": "matt",
+      "title": "第20课：学习本身是项目，就建成教学工作区",
+      "url": "https://stelfojia2023.github.io/2026/12/15/matt-teach/",
+      "source": "https://www.aihero.dev/skills-teach",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 20,
+      "skill_slug": "teach",
+      "next_cursor": "https://www.aihero.dev/skills-wait-what"
     }
   ],
   "cursors": {
