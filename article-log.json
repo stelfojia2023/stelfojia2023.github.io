@@ -987,6 +987,58 @@
       "series_order": 20,
       "skill_slug": "teach",
       "next_cursor": "https://www.aihero.dev/skills-wait-what"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "ai",
+      "title": "代理队变大，先缩短到同一分的时间",
+      "url": "https://stelfojia2023.github.io/2026/12/16/ai-scaling-agents-team-factor/",
+      "source": "https://www.anthropic.com/institute/scaling-agents",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tongjian",
+      "title": "王崩了，安王骄就立了",
+      "url": "https://stelfojia2023.github.io/2026/12/16/tongjian-wang-beng-anwang/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "子安王驕立。",
+      "next_start": "盜殺楚聲王，國人立其子〔疑，是為〕悼王",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-16",
+      "category": "agama",
+      "title": "第21经：动摇时，则为魔所缚",
+      "url": "https://stelfojia2023.github.io/2026/12/16/agama-sa21-dongyao/",
+      "source": "https://suttacentral.net/sa21/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第21经 p.4b27–4c20，至「成阿羅漢」",
+      "next_start": "T02n0099 第22经 p.4c21「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-16",
+      "category": "matt",
+      "title": "第21课：上一句没听懂，就让它重讲",
+      "url": "https://stelfojia2023.github.io/2026/12/16/matt-wait-what/",
+      "source": "https://www.aihero.dev/skills-wait-what",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 21,
+      "skill_slug": "wait-what",
+      "next_cursor": "https://www.aihero.dev/skills-writing-for-agents"
     }
   ],
   "cursors": {
