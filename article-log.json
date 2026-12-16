@@ -1039,6 +1039,58 @@
       "series_order": 21,
       "skill_slug": "wait-what",
       "next_cursor": "https://www.aihero.dev/skills-writing-for-agents"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ai",
+      "title": "套具对方来养，沙箱你来选",
+      "url": "https://stelfojia2023.github.io/2026/12/17/ai-agents-api-harness/",
+      "source": "https://openai.com/index/introducing-the-agents-api/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tongjian",
+      "title": "盗杀了声王，国人立其子",
+      "url": "https://stelfojia2023.github.io/2026/12/17/tongjian-dao-sha-chu-sheng/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "盜殺楚聲王，國人立其子〔疑，是為〕悼王。",
+      "next_start": "秦伐魏，至陽〔狐〕(孤)",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "agama",
+      "title": "第22经：正观无常已，色爱即除",
+      "url": "https://stelfojia2023.github.io/2026/12/17/agama-sa22-jiebo/",
+      "source": "https://suttacentral.net/sa22/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第22经 p.4c21–5a10，至「成阿羅漢」",
+      "next_start": "T02n0099 第23经 p.5a12「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "matt",
+      "title": "第22课：写给代理读，默认先删",
+      "url": "https://stelfojia2023.github.io/2026/12/17/matt-writing-for-agents/",
+      "source": "https://www.aihero.dev/skills-writing-for-agents",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 22,
+      "skill_slug": "writing-for-agents",
+      "next_cursor": "https://www.aihero.dev/skills-pr"
     }
   ],
   "cursors": {
