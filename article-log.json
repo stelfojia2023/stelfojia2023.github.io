@@ -1046,7 +1046,7 @@
       "title": "套具对方来养，沙箱你来选",
       "url": "https://stelfojia2023.github.io/2026/12/17/ai-agents-api-harness/",
       "source": "https://openai.com/index/introducing-the-agents-api/",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1059,7 +1059,7 @@
       "title": "盗杀了声王，国人立其子",
       "url": "https://stelfojia2023.github.io/2026/12/17/tongjian-dao-sha-chu-sheng/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "盜殺楚聲王，國人立其子〔疑，是為〕悼王。",
       "next_start": "秦伐魏，至陽〔狐〕(孤)",
       "series_order": null,
@@ -1072,7 +1072,7 @@
       "title": "第22经：正观无常已，色爱即除",
       "url": "https://stelfojia2023.github.io/2026/12/17/agama-sa22-jiebo/",
       "source": "https://suttacentral.net/sa22/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第22经 p.4c21–5a10，至「成阿羅漢」",
       "next_start": "T02n0099 第23经 p.5a12「如是我聞」",
       "series_order": null,
@@ -1085,7 +1085,7 @@
       "title": "第22课：写给代理读，默认先删",
       "url": "https://stelfojia2023.github.io/2026/12/17/matt-writing-for-agents/",
       "source": "https://www.aihero.dev/skills-writing-for-agents",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 22,
@@ -1096,26 +1096,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-16 已核验上线《代理队变大，先缩短到同一分的时间》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-17 已核验上线《套具对方来养，沙箱你来选》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "盜殺楚聲王，國人立其子〔疑，是為〕悼王",
-      "next_start": "盜殺楚聲王，國人立其子〔疑，是為〕悼王",
-      "read_until": "子安王驕立。",
-      "note": "2026-12-16 已核验上线，读到「子安王驕立」。下篇从威烈王二十四年同条「盜殺楚聲王，國人立其子〔疑，是為〕悼王」接。不要把「王崩，子安王驕立」倒进下篇，除非下篇自己的文字里有。也不要把安王元年「秦伐魏」提前写进下篇的起点。"
+      "next": "秦伐魏，至陽〔狐〕(孤)",
+      "next_start": "秦伐魏，至陽〔狐〕(孤)",
+      "read_until": "盜殺楚聲王，國人立其子〔疑，是為〕悼王。",
+      "note": "2026-12-17 已核验上线，读到「盜殺楚聲王，國人立其子〔疑，是為〕悼王」。下篇从安王元年「秦伐魏，至陽〔狐〕(孤)」接。不要把威烈王二十四年的盗杀句倒进下篇，除非下篇自己的文字里有。也不要把安王二年「魏、韓、趙伐楚」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第22经 p.4c21「如是我聞」",
-      "next_start": "T02n0099 第22经 p.4c21「如是我聞」",
-      "read_until": "T02n0099 第21经 p.4b27–4c20，至「成阿羅漢」",
-      "note": "2026-12-16 已核验上线第21经。下一天从第22经 p.4c21 接。第21经短句是「动摇时，则为魔所缚」。不要把第20经的「染经亦如是说」补进第21经。第22经经题作「劫波所问」。"
+      "next": "T02n0099 第23经 p.5a12「如是我聞」",
+      "next_start": "T02n0099 第23经 p.5a12「如是我聞」",
+      "read_until": "T02n0099 第22经 p.4c21–5a10，至「成阿羅漢」",
+      "note": "2026-12-17 已核验上线第22经。下一天从第23经 p.5a12 接。第22经经题作「劫波所问」，短句是「正观无常已，色爱即除」。不要把第21经的「动摇」补进第22经。第23经经题作「罗睺罗所问」。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-writing-for-agents",
-      "next_cursor": "https://www.aihero.dev/skills-writing-for-agents",
-      "series_order": 22,
-      "skill_slug": "writing-for-agents",
-      "note": "第21课 wait-what 已于 2026-12-16 核验上线。下一课按 https://www.aihero.dev/skills 的 Productivity 栏顺序：wait-what 之后是 writing-for-agents。teach、grill-me、handoff、to-questionnaire 已讲过。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
+      "next": "https://www.aihero.dev/skills-pr",
+      "next_cursor": "https://www.aihero.dev/skills-pr",
+      "series_order": 23,
+      "skill_slug": "pr",
+      "note": "第22课 writing-for-agents 已于 2026-12-17 核验上线。下一课按 https://www.aihero.dev/skills 的 Reference 栏顺序：writing-for-agents 之后是 pr。Productivity 栏已讲完。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
     }
   },
   "entry_schema": {
