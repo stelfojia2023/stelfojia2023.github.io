@@ -1098,7 +1098,7 @@
       "title": "每张未完成的票，都要有代理在跑",
       "url": "https://stelfojia2023.github.io/2026/12/18/ai-symphony-open-task/",
       "source": "https://openai.com/index/open-source-codex-orchestration-symphony/",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1111,7 +1111,7 @@
       "title": "秦伐魏，写到阳狐就停",
       "url": "https://stelfojia2023.github.io/2026/12/18/tongjian-qin-yanghu/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "秦伐魏，至陽〔狐〕(孤)。",
       "next_start": "魏、韓、趙伐楚，至〔乘〕(桑)丘",
       "series_order": null,
@@ -1124,7 +1124,7 @@
       "title": "第23经：非我、不异我、不相在",
       "url": "https://stelfojia2023.github.io/2026/12/18/agama-sa23-not-self/",
       "source": "https://suttacentral.net/sa23/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第23经 p.5a12–5b04，至「歡喜奉行」",
       "next_start": "T02n0099 第24经 p.5b06「如是我聞」",
       "series_order": null,
@@ -1137,7 +1137,7 @@
       "title": "第23课：正文只给形状，不开拉取请求",
       "url": "https://stelfojia2023.github.io/2026/12/18/matt-pr/",
       "source": "https://www.aihero.dev/skills-pr",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 23,
@@ -1148,26 +1148,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-17 已核验上线《套具对方来养，沙箱你来选》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-18 已核验上线《每张未完成的票，都要有代理在跑》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "秦伐魏，至陽〔狐〕(孤)",
-      "next_start": "秦伐魏，至陽〔狐〕(孤)",
-      "read_until": "盜殺楚聲王，國人立其子〔疑，是為〕悼王。",
-      "note": "2026-12-17 已核验上线，读到「盜殺楚聲王，國人立其子〔疑，是為〕悼王」。下篇从安王元年「秦伐魏，至陽〔狐〕(孤)」接。不要把威烈王二十四年的盗杀句倒进下篇，除非下篇自己的文字里有。也不要把安王二年「魏、韓、趙伐楚」提前写进下篇的起点。"
+      "next": "魏、韓、趙伐楚，至〔乘〕(桑)丘",
+      "next_start": "魏、韓、趙伐楚，至〔乘〕(桑)丘",
+      "read_until": "秦伐魏，至陽〔狐〕(孤)。",
+      "note": "2026-12-18 已核验上线，读到安王元年「秦伐魏，至陽〔狐〕(孤)」。下篇从安王二年「魏、韓、趙伐楚，至〔乘〕(桑)丘」接。不要把安王元年的秦伐魏倒进下篇。安王二年这一年还有「鄭圍韓陽翟」等句，下篇自己再定收到哪里；不要把安王三年「王子定奔晉」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第23经 p.5a12「如是我聞」",
-      "next_start": "T02n0099 第23经 p.5a12「如是我聞」",
-      "read_until": "T02n0099 第22经 p.4c21–5a10，至「成阿羅漢」",
-      "note": "2026-12-17 已核验上线第22经。下一天从第23经 p.5a12 接。第22经经题作「劫波所问」，短句是「正观无常已，色爱即除」。不要把第21经的「动摇」补进第22经。第23经经题作「罗睺罗所问」。"
+      "next": "T02n0099 第24经 p.5b06「如是我聞」",
+      "next_start": "T02n0099 第24经 p.5b06「如是我聞」",
+      "read_until": "T02n0099 第23经 p.5a12–5b04，至「歡喜奉行」",
+      "note": "2026-12-18 已核验上线第23经。下一天从第24经 p.5b06 接。第23经经题作「罗睺罗所问」，短句是「非我、不异我、不相在」。不要把第22经的「正观无常」补进第23经。第24经经题同样作「罗睺罗所问」，但是佛问罗睺罗。第24经末尾之后的摄颂不要倒进第24经的起点。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-pr",
-      "next_cursor": "https://www.aihero.dev/skills-pr",
-      "series_order": 23,
-      "skill_slug": "pr",
-      "note": "第22课 writing-for-agents 已于 2026-12-17 核验上线。下一课按 https://www.aihero.dev/skills 的 Reference 栏顺序：writing-for-agents 之后是 pr。Productivity 栏已讲完。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
+      "next": "https://www.aihero.dev/skills-grilling",
+      "next_cursor": "https://www.aihero.dev/skills-grilling",
+      "series_order": 24,
+      "skill_slug": "grilling",
+      "note": "第23课 pr 已于 2026-12-18 核验上线。下一课按 https://www.aihero.dev/skills 的 Reference 栏顺序：pr 之后印着 codebase-design、domain-modeling，这两课已分别在第12课、第11课上线，不重发。尚未单讲的下一项是 grilling。Productivity 栏已讲完。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览在 grilling 之后还列着 tdd，不要提前。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
     }
   },
   "entry_schema": {
