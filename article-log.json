@@ -1091,6 +1091,58 @@
       "series_order": 22,
       "skill_slug": "writing-for-agents",
       "next_cursor": "https://www.aihero.dev/skills-pr"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ai",
+      "title": "每张未完成的票，都要有代理在跑",
+      "url": "https://stelfojia2023.github.io/2026/12/18/ai-symphony-open-task/",
+      "source": "https://openai.com/index/open-source-codex-orchestration-symphony/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-18",
+      "category": "tongjian",
+      "title": "秦伐魏，写到阳狐就停",
+      "url": "https://stelfojia2023.github.io/2026/12/18/tongjian-qin-yanghu/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "秦伐魏，至陽〔狐〕(孤)。",
+      "next_start": "魏、韓、趙伐楚，至〔乘〕(桑)丘",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-18",
+      "category": "agama",
+      "title": "第23经：非我、不异我、不相在",
+      "url": "https://stelfojia2023.github.io/2026/12/18/agama-sa23-not-self/",
+      "source": "https://suttacentral.net/sa23/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第23经 p.5a12–5b04，至「歡喜奉行」",
+      "next_start": "T02n0099 第24经 p.5b06「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-18",
+      "category": "matt",
+      "title": "第23课：正文只给形状，不开拉取请求",
+      "url": "https://stelfojia2023.github.io/2026/12/18/matt-pr/",
+      "source": "https://www.aihero.dev/skills-pr",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 23,
+      "skill_slug": "pr",
+      "next_cursor": "https://www.aihero.dev/skills-grilling"
     }
   ],
   "cursors": {
