@@ -1143,6 +1143,58 @@
       "series_order": 23,
       "skill_slug": "pr",
       "next_cursor": "https://www.aihero.dev/skills-grilling"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ai",
+      "title": "仓库里的改动可过，危险动作先过分类器",
+      "url": "https://stelfojia2023.github.io/2026/12/19/ai-claude-code-auto-mode/",
+      "source": "https://www.anthropic.com/research/claude-code-auto-mode",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-19",
+      "category": "tongjian",
+      "title": "三家伐楚，写到乘丘就停",
+      "url": "https://stelfojia2023.github.io/2026/12/19/tongjian-sanjia-chengqiu/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "魏、韓、趙伐楚，至〔乘〕(桑)丘。",
+      "next_start": "鄭圍韓陽翟",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-19",
+      "category": "agama",
+      "title": "第24经：超越疑心，远离诸相",
+      "url": "https://stelfojia2023.github.io/2026/12/19/agama-sa24-beyond-doubt/",
+      "source": "https://suttacentral.net/sa24/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第24经 p.5b06–5b25，至「歡喜奉行」",
+      "next_start": "T02n0099 第25经 p.5b29「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-19",
+      "category": "matt",
+      "title": "第24课：一轮问完边界，决定仍等你",
+      "url": "https://stelfojia2023.github.io/2026/12/19/matt-grilling/",
+      "source": "https://www.aihero.dev/skills-grilling",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 24,
+      "skill_slug": "grilling",
+      "next_cursor": "https://www.aihero.dev/skills-tdd"
     }
   ],
   "cursors": {
