@@ -1195,6 +1195,58 @@
       "series_order": 24,
       "skill_slug": "grilling",
       "next_cursor": "https://www.aihero.dev/skills-tdd"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "ai",
+      "title": "做的和评的拆开，冲刺这一层可以再拆掉",
+      "url": "https://stelfojia2023.github.io/2026/12/20/ai-harness-planner-evaluator/",
+      "source": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-20",
+      "category": "tongjian",
+      "title": "郑围韩阳翟，写到围就停",
+      "url": "https://stelfojia2023.github.io/2026/12/20/tongjian-zheng-yangzhai/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "鄭圍韓陽翟。",
+      "next_start": "韓景侯薨，子烈侯取立",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-20",
+      "category": "agama",
+      "title": "第25经：闻色是生厌、离欲、灭尽、寂静法，是名多闻",
+      "url": "https://stelfojia2023.github.io/2026/12/20/agama-sa25-learned/",
+      "source": "https://suttacentral.net/sa25/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第25经 p.5b29–5c08，至「作禮而去」",
+      "next_start": "T02n0099 第26经 p.5c10「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-20",
+      "category": "matt",
+      "title": "第25课：先约定接缝，再红再绿，重构不在这一圈",
+      "url": "https://stelfojia2023.github.io/2026/12/20/matt-tdd/",
+      "source": "https://www.aihero.dev/skills-tdd",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": 25,
+      "skill_slug": "tdd",
+      "next_cursor": null
     }
   ],
   "cursors": {
