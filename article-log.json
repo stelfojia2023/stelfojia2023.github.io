@@ -1202,7 +1202,7 @@
       "title": "做的和评的拆开，冲刺这一层可以再拆掉",
       "url": "https://stelfojia2023.github.io/2026/12/20/ai-harness-planner-evaluator/",
       "source": "https://www.anthropic.com/research/harness-design-long-running-apps",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1215,7 +1215,7 @@
       "title": "郑围韩阳翟，写到围就停",
       "url": "https://stelfojia2023.github.io/2026/12/20/tongjian-zheng-yangzhai/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "鄭圍韓陽翟。",
       "next_start": "韓景侯薨，子烈侯取立",
       "series_order": null,
@@ -1228,7 +1228,7 @@
       "title": "第25经：闻色是生厌、离欲、灭尽、寂静法，是名多闻",
       "url": "https://stelfojia2023.github.io/2026/12/20/agama-sa25-learned/",
       "source": "https://suttacentral.net/sa25/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第25经 p.5b29–5c08，至「作禮而去」",
       "next_start": "T02n0099 第26经 p.5c10「如是我聞」",
       "series_order": null,
@@ -1241,7 +1241,7 @@
       "title": "第25课：先约定接缝，再红再绿，重构不在这一圈",
       "url": "https://stelfojia2023.github.io/2026/12/20/matt-tdd/",
       "source": "https://www.aihero.dev/skills-tdd",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": 25,
@@ -1252,26 +1252,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-19 已核验上线《仓库里的改动可过，危险动作先过分类器》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-20 已核验上线《做的和评的拆开，冲刺这一层可以再拆掉》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "鄭圍韓陽翟",
-      "next_start": "鄭圍韓陽翟",
-      "read_until": "魏、韓、趙伐楚，至〔乘〕(桑)丘。",
-      "note": "2026-12-19 已核验上线，读到安王二年「魏、韓、趙伐楚，至〔乘〕(桑)丘」。下篇从同一年「鄭圍韓陽翟」接。不要把安王元年的秦伐魏倒进下篇。安王二年这一年还有韩景侯薨、赵烈侯薨、秦简公薨等句，下篇自己再定收到哪里；不要把安王三年「王子定奔晉」提前写进下篇的起点。"
+      "next": "韓景侯薨，子烈侯取立",
+      "next_start": "韓景侯薨，子烈侯取立",
+      "read_until": "鄭圍韓陽翟。",
+      "note": "2026-12-20 已核验上线，读到安王二年「鄭圍韓陽翟」。下篇从同一年「韓景侯薨，子烈侯取立」接。不要把同一年的「三家伐楚」倒进下篇。安王二年这一年还有赵烈侯薨、秦简公薨等句，下篇自己再定收到哪里；不要把安王三年「王子定奔晉」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第25经 p.5b29「如是我聞」",
-      "next_start": "T02n0099 第25经 p.5b29「如是我聞」",
-      "read_until": "T02n0099 第24经 p.5b06–5b25，至「歡喜奉行」",
-      "note": "2026-12-19 已核验上线第24经。下一天从第25经 p.5b29 接。第24经经题仍作「罗睺罗所问」，但是佛问罗睺罗，短句是「超越疑心，远离诸相，寂静解脱」。不要把第23经的「能令」和色上的「正观」补进第24经。第24经「欢喜奉行」之后、第25经之前有摄颂，不要倒进第25经的起点。第25经经题作「多闻」，住地换成舍卫国祇树给孤独园。"
+      "next": "T02n0099 第26经 p.5c10「如是我聞」",
+      "next_start": "T02n0099 第26经 p.5c10「如是我聞」",
+      "read_until": "T02n0099 第25经 p.5b29–5c08，至「作禮而去」",
+      "note": "2026-12-20 已核验上线第25经。下一天从第26经 p.5c10 接。第25经经题作「多闻」，住地是舍卫国祇树给孤独园，短句是「若闻色是生厌、离欲、灭尽、寂静法，是名多闻」。不要把第24经的问法补进第25经。第24经「欢喜奉行」之后、第25经之前有摄颂，不要倒进第25经。第26经经题作「善说法」，问的是怎样才叫法师。"
     },
     "matt": {
-      "next": "https://www.aihero.dev/skills-tdd",
-      "next_cursor": "https://www.aihero.dev/skills-tdd",
+      "next": null,
+      "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第24课 grilling 已于 2026-12-19 核验上线。下一课按 https://www.aihero.dev/skills 的 Reference 栏顺序：grilling 之后是 tdd。仓库文件在 skills/productivity/grilling/，总览把它印在 Reference，不因此重排。Productivity 栏已讲完。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。总览和说明页不一致时，用法跟说明页，目录位置跟总览栏顺序。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。按计划停止 Matt 栏并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
