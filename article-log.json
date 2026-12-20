@@ -1247,6 +1247,45 @@
       "series_order": 25,
       "skill_slug": "tdd",
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-21",
+      "category": "ai",
+      "title": "发现只要几小时，固件补丁还要走几个月",
+      "url": "https://stelfojia2023.github.io/2026/12/21/ai-edk2-firmware-cve/",
+      "source": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-21",
+      "category": "tongjian",
+      "title": "韩赵秦三家死，谁来立后",
+      "url": "https://stelfojia2023.github.io/2026/12/21/tongjian-anwang2-succession/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "秦簡公薨，子惠公立。",
+      "next_start": "王子定奔晉",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-21",
+      "category": "agama",
+      "title": "第26经：于色说是生厌、离欲、灭尽、寂静法者，是名法师",
+      "url": "https://stelfojia2023.github.io/2026/12/21/agama-sa26-dharma-teacher/",
+      "source": "https://suttacentral.net/sa26/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第26经 p.5c10–5c19，至「作禮而去」",
+      "next_start": "T02n0099 第27经 p.5c21「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
