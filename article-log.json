@@ -1286,6 +1286,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-22",
+      "category": "ai",
+      "title": "同一套套具，靠 App Server 接到各处界面",
+      "url": "https://stelfojia2023.github.io/2026/12/22/ai-codex-app-server/",
+      "source": "https://openai.com/index/unlocking-the-codex-harness/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tongjian",
+      "title": "王子定奔了晋，只写到奔",
+      "url": "https://stelfojia2023.github.io/2026/12/22/tongjian-wangzi-ding-ben-jin/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "王子定奔晉。",
+      "next_start": "虢山崩，壅河",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-22",
+      "category": "agama",
+      "title": "第27经：于色向厌、离欲、灭尽，是名法次法向",
+      "url": "https://stelfojia2023.github.io/2026/12/22/agama-sa27-dharma-orientation/",
+      "source": "https://suttacentral.net/sa27/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第27经 p.5c21–5c28，至「作禮而去」",
+      "next_start": "T02n0099 第28经 p.6a01「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
