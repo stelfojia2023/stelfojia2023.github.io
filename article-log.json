@@ -1293,7 +1293,7 @@
       "title": "同一套套具，靠 App Server 接到各处界面",
       "url": "https://stelfojia2023.github.io/2026/12/22/ai-codex-app-server/",
       "source": "https://openai.com/index/unlocking-the-codex-harness/",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1306,7 +1306,7 @@
       "title": "王子定奔了晋，只写到奔",
       "url": "https://stelfojia2023.github.io/2026/12/22/tongjian-wangzi-ding-ben-jin/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "王子定奔晉。",
       "next_start": "虢山崩，壅河",
       "series_order": null,
@@ -1319,7 +1319,7 @@
       "title": "第27经：于色向厌、离欲、灭尽，是名法次法向",
       "url": "https://stelfojia2023.github.io/2026/12/22/agama-sa27-dharma-orientation/",
       "source": "https://suttacentral.net/sa27/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第27经 p.5c21–5c28，至「作禮而去」",
       "next_start": "T02n0099 第28经 p.6a01「如是我聞」",
       "series_order": null,
@@ -1330,19 +1330,19 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-21 已核验上线《发现只要几小时，固件补丁还要走几个月》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-22 已核验上线《同一套套具，靠 App Server 接到各处界面》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "王子定奔晉",
-      "next_start": "王子定奔晉",
-      "read_until": "秦簡公薨，子惠公立。",
-      "note": "2026-12-21 已核验上线，读完安王二年条下韩、赵、秦三句继立，读到「秦簡公薨，子惠公立」。下篇从安王三年「王子定奔晉」接。不要把「虢山崩，壅河」提前写进下篇的起点。"
+      "next": "虢山崩，壅河",
+      "next_start": "虢山崩，壅河",
+      "read_until": "王子定奔晉。",
+      "note": "2026-12-22 已核验上线，读完安王三年条下第一条「王子定奔晉」。下篇从同条第二条「虢山崩，壅河」接。不要把安王四年「楚敗鄭師，圍鄭」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第27经 p.5c21「如是我聞」",
-      "next_start": "T02n0099 第27经 p.5c21「如是我聞」",
-      "read_until": "T02n0099 第26经 p.5c10–5c19，至「作禮而去」",
-      "note": "2026-12-21 已核验上线第26经。下一天从第27经 p.5c21 接。第26经经题作「善说法」，住地是舍卫国祇树给孤独园，短句是「若于色说是生厌、离欲、灭尽、寂静法者，是名法师」。不要把第25经的「多闻」补进第26经。第27经经题作「向法」，问的是怎样才叫法次法向。"
+      "next": "T02n0099 第28经 p.6a01「如是我聞」",
+      "next_start": "T02n0099 第28经 p.6a01「如是我聞」",
+      "read_until": "T02n0099 第27经 p.5c21–5c28，至「作禮而去」",
+      "note": "2026-12-22 已核验上线第27经。下一天从第28经 p.6a01 接。第27经经题作「向法」，住地是舍卫国祇树给孤独园，短句是「於色向厭、離欲、滅盡，是名法次法向」。不要把第25经的「多闻」或第26经的「法师」补进第27经。第28经经题作「见法涅槃」。"
     },
     "matt": {
       "next": null,
