@@ -1332,7 +1332,7 @@
       "title": "套具与算力拆开，沙箱可以换",
       "url": "https://stelfojia2023.github.io/2026/12/23/ai-agents-sdk-harness/",
       "source": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1345,7 +1345,7 @@
       "title": "虢山崩了，河被壅住",
       "url": "https://stelfojia2023.github.io/2026/12/23/tongjian-guoshan-beng-yonghe/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "虢山崩，壅河。",
       "next_start": "楚敗鄭師，圍鄭",
       "series_order": null,
@@ -1358,7 +1358,7 @@
       "title": "第28经：于色生厌、离欲、灭尽，心正解脱，是名见法涅槃",
       "url": "https://stelfojia2023.github.io/2026/12/23/agama-sa28-see-dharma-nirvana/",
       "source": "https://suttacentral.net/sa28/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第28经 p.6a01–6a11，至「作禮而去」",
       "next_start": "T02n0099 第29经 p.6a13「如是我聞」",
       "series_order": null,
@@ -1369,19 +1369,19 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-22 已核验上线《同一套套具，靠 App Server 接到各处界面》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-23 已核验上线《套具与算力拆开，沙箱可以换》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "虢山崩，壅河",
-      "next_start": "虢山崩，壅河",
-      "read_until": "王子定奔晉。",
-      "note": "2026-12-22 已核验上线，读完安王三年条下第一条「王子定奔晉」。下篇从同条第二条「虢山崩，壅河」接。不要把安王四年「楚敗鄭師，圍鄭」提前写进下篇的起点。"
+      "next": "楚敗鄭師，圍鄭",
+      "next_start": "楚敗鄭師，圍鄭",
+      "read_until": "虢山崩，壅河。",
+      "note": "2026-12-23 已核验上线，读完安王三年条下第二条「虢山崩，壅河」。下篇从安王四年「楚敗鄭師，圍鄭」接；维基文库正文「敗鄭師」带校补括号，下篇按该页核对。不要把安王五年「日有食之」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第28经 p.6a01「如是我聞」",
-      "next_start": "T02n0099 第28经 p.6a01「如是我聞」",
-      "read_until": "T02n0099 第27经 p.5c21–5c28，至「作禮而去」",
-      "note": "2026-12-22 已核验上线第27经。下一天从第28经 p.6a01 接。第27经经题作「向法」，住地是舍卫国祇树给孤独园，短句是「於色向厭、離欲、滅盡，是名法次法向」。不要把第25经的「多闻」或第26经的「法师」补进第27经。第28经经题作「见法涅槃」。"
+      "next": "T02n0099 第29经 p.6a13「如是我聞」",
+      "next_start": "T02n0099 第29经 p.6a13「如是我聞」",
+      "read_until": "T02n0099 第28经 p.6a01–6a11，至「作禮而去」",
+      "note": "2026-12-23 已核验上线第28经。下一天从第29经 p.6a13 接。第28经经题作「见法涅槃」，住地是舍卫国祇树给孤独园，短句是「於色生厭、離欲、滅盡，不起諸漏，心正解脫，是名比丘見法涅槃」。不要把第27经的「法次法向」补进第28经。第29经经题作「三密离提」，问者有名。"
     },
     "matt": {
       "next": null,
