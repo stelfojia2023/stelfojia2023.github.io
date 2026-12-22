@@ -1325,6 +1325,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-23",
+      "category": "ai",
+      "title": "套具与算力拆开，沙箱可以换",
+      "url": "https://stelfojia2023.github.io/2026/12/23/ai-agents-sdk-harness/",
+      "source": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-23",
+      "category": "tongjian",
+      "title": "虢山崩了，河被壅住",
+      "url": "https://stelfojia2023.github.io/2026/12/23/tongjian-guoshan-beng-yonghe/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "虢山崩，壅河。",
+      "next_start": "楚敗鄭師，圍鄭",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-23",
+      "category": "agama",
+      "title": "第28经：于色生厌、离欲、灭尽，心正解脱，是名见法涅槃",
+      "url": "https://stelfojia2023.github.io/2026/12/23/agama-sa28-see-dharma-nirvana/",
+      "source": "https://suttacentral.net/sa28/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第28经 p.6a01–6a11，至「作禮而去」",
+      "next_start": "T02n0099 第29经 p.6a13「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
