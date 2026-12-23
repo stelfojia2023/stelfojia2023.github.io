@@ -1371,7 +1371,7 @@
       "title": "工具别一次塞满，用代码按需去取",
       "url": "https://stelfojia2023.github.io/2026/12/24/ai-mcp-code-execution/",
       "source": "https://www.anthropic.com/research/code-execution-with-mcp",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1384,7 +1384,7 @@
       "title": "楚败了郑师，写到围郑就停",
       "url": "https://stelfojia2023.github.io/2026/12/24/tongjian-chu-bai-zheng-wei-zheng/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "楚〔敗鄭師〕，圍鄭。",
       "next_start": "鄭人殺其相駟子陽",
       "series_order": null,
@@ -1397,7 +1397,7 @@
       "title": "第29经：于色说厌、离欲、灭尽，是名说法师",
       "url": "https://stelfojia2023.github.io/2026/12/24/agama-sa29-dharma-speaker/",
       "source": "https://suttacentral.net/sa29/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第29经 p.6a13–6a21，至「作禮而去」",
       "next_start": "T02n0099 第30经 p.6a24「如是我聞」",
       "series_order": null,
@@ -1408,26 +1408,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-23 已核验上线《套具与算力拆开，沙箱可以换》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-24 已核验上线《工具别一次塞满，用代码按需去取》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "楚敗鄭師，圍鄭",
-      "next_start": "楚敗鄭師，圍鄭",
-      "read_until": "虢山崩，壅河。",
-      "note": "2026-12-23 已核验上线，读完安王三年条下第二条「虢山崩，壅河」。下篇从安王四年「楚敗鄭師，圍鄭」接；维基文库正文「敗鄭師」带校补括号，下篇按该页核对。不要把安王五年「日有食之」提前写进下篇的起点。"
+      "next": "鄭人殺其相駟子陽",
+      "next_start": "鄭人殺其相駟子陽",
+      "read_until": "楚〔敗鄭師〕，圍鄭。",
+      "note": "2026-12-24 已核验上线，读完安王四年条下「楚〔敗鄭師〕，圍鄭。」。下篇从同条「鄭人殺其相駟子陽」接；维基文库正文「敗鄭師」带校补括号，本篇已按该页保留标记。不要把安王五年「日有食之」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第29经 p.6a13「如是我聞」",
-      "next_start": "T02n0099 第29经 p.6a13「如是我聞」",
-      "read_until": "T02n0099 第28经 p.6a01–6a11，至「作禮而去」",
-      "note": "2026-12-23 已核验上线第28经。下一天从第29经 p.6a13 接。第28经经题作「见法涅槃」，住地是舍卫国祇树给孤独园，短句是「於色生厭、離欲、滅盡，不起諸漏，心正解脫，是名比丘見法涅槃」。不要把第27经的「法次法向」补进第28经。第29经经题作「三密离提」，问者有名。"
+      "next": "T02n0099 第30经 p.6a24「如是我聞」",
+      "next_start": "T02n0099 第30经 p.6a24「如是我聞」",
+      "read_until": "T02n0099 第29经 p.6a13–6a21，至「作禮而去」",
+      "note": "2026-12-24 已核验上线第29经。下一天从第30经接；住地改到王舍城迦兰陀竹园，问答转到舍利弗与输屡那。第29经经题作「三密离提」，问者有名三蜜离提，短句是「於色說厭、離欲、滅盡，是名說法師」。不要把第26经的「法师」或第28经的「见法涅槃」补进第29经。"
     },
     "matt": {
       "next": null,
       "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。按计划停止 Matt 栏并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-24 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
