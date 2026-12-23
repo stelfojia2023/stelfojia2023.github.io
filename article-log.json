@@ -1364,6 +1364,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-24",
+      "category": "ai",
+      "title": "工具别一次塞满，用代码按需去取",
+      "url": "https://stelfojia2023.github.io/2026/12/24/ai-mcp-code-execution/",
+      "source": "https://www.anthropic.com/research/code-execution-with-mcp",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-24",
+      "category": "tongjian",
+      "title": "楚败了郑师，写到围郑就停",
+      "url": "https://stelfojia2023.github.io/2026/12/24/tongjian-chu-bai-zheng-wei-zheng/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "楚〔敗鄭師〕，圍鄭。",
+      "next_start": "鄭人殺其相駟子陽",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-24",
+      "category": "agama",
+      "title": "第29经：于色说厌、离欲、灭尽，是名说法师",
+      "url": "https://stelfojia2023.github.io/2026/12/24/agama-sa29-dharma-speaker/",
+      "source": "https://suttacentral.net/sa29/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第29经 p.6a13–6a21，至「作禮而去」",
+      "next_start": "T02n0099 第30经 p.6a24「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
