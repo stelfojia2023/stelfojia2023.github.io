@@ -1403,6 +1403,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-25",
+      "category": "ai",
+      "title": "技能是文件夹，先只装名字和说明",
+      "url": "https://stelfojia2023.github.io/2026/12/25/ai-agent-skills/",
+      "source": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-25",
+      "category": "tongjian",
+      "title": "郑人杀了相，只写到驷子阳",
+      "url": "https://stelfojia2023.github.io/2026/12/25/tongjian-zheng-sha-si-ziyang/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "鄭人殺其相駟子陽。",
+      "next_start": "日有食之",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-25",
+      "category": "agama",
+      "title": "第30经：无常色上说我胜我等我劣，不见真实",
+      "url": "https://stelfojia2023.github.io/2026/12/25/agama-sa30-shulouna/",
+      "source": "https://suttacentral.net/sa30/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第30经 p.6a24–6c03，至「作禮而去」",
+      "next_start": "T02n0099 第31经「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
