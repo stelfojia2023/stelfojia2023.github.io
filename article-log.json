@@ -1410,7 +1410,7 @@
       "title": "技能是文件夹，先只装名字和说明",
       "url": "https://stelfojia2023.github.io/2026/12/25/ai-agent-skills/",
       "source": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1423,7 +1423,7 @@
       "title": "郑人杀了相，只写到驷子阳",
       "url": "https://stelfojia2023.github.io/2026/12/25/tongjian-zheng-sha-si-ziyang/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "鄭人殺其相駟子陽。",
       "next_start": "日有食之",
       "series_order": null,
@@ -1436,7 +1436,7 @@
       "title": "第30经：无常色上说我胜我等我劣，不见真实",
       "url": "https://stelfojia2023.github.io/2026/12/25/agama-sa30-shulouna/",
       "source": "https://suttacentral.net/sa30/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第30经 p.6a24–6c03，至「作禮而去」",
       "next_start": "T02n0099 第31经「如是我聞」",
       "series_order": null,
@@ -1447,26 +1447,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-24 已核验上线《工具别一次塞满，用代码按需去取》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-25 已核验上线《技能是文件夹，先只装名字和说明》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "鄭人殺其相駟子陽",
-      "next_start": "鄭人殺其相駟子陽",
-      "read_until": "楚〔敗鄭師〕，圍鄭。",
-      "note": "2026-12-24 已核验上线，读完安王四年条下「楚〔敗鄭師〕，圍鄭。」。下篇从同条「鄭人殺其相駟子陽」接；维基文库正文「敗鄭師」带校补括号，本篇已按该页保留标记。不要把安王五年「日有食之」提前写进下篇的起点。"
+      "next": "日有食之",
+      "next_start": "日有食之",
+      "read_until": "鄭人殺其相駟子陽。",
+      "note": "2026-12-25 已核验上线，读完安王四年条下「鄭人殺其相駟子陽。」。下篇从安王五年「日有食之」接。不要把安王六年「鄭駟子陽之黨弒繻公」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第30经 p.6a24「如是我聞」",
-      "next_start": "T02n0099 第30经 p.6a24「如是我聞」",
-      "read_until": "T02n0099 第29经 p.6a13–6a21，至「作禮而去」",
-      "note": "2026-12-24 已核验上线第29经。下一天从第30经接；住地改到王舍城迦兰陀竹园，问答转到舍利弗与输屡那。第29经经题作「三密离提」，问者有名三蜜离提，短句是「於色說厭、離欲、滅盡，是名說法師」。不要把第26经的「法师」或第28经的「见法涅槃」补进第29经。"
+      "next": "T02n0099 第31经「如是我聞」",
+      "next_start": "T02n0099 第31经「如是我聞」",
+      "read_until": "T02n0099 第30经 p.6a24–6c03，至「作禮而去」",
+      "note": "2026-12-25 已核验上线第30经。下一天从第31经接；经题仍作「输屡那」。第30经住地是王舍城迦兰陀竹园，问答是舍利弗与输屡那，短句核心是无常色上说「我胜、我等、我劣」而不见真实。不要把第29经的「说法师」或第23经罗睺罗问法补进第30经。"
     },
     "matt": {
       "next": null,
       "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-24 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-25 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
