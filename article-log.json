@@ -1442,6 +1442,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ai",
+      "title": "十六个代理并行，先把题拆成可锁任务",
+      "url": "https://stelfojia2023.github.io/2026/12/26/ai-parallel-c-compiler/",
+      "source": "https://www.anthropic.com/engineering/building-c-compiler",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-26",
+      "category": "tongjian",
+      "title": "日有食之，只写到日食",
+      "url": "https://stelfojia2023.github.io/2026/12/26/tongjian-ri-you-shi-zhi/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "日有食之。",
+      "next_start": "〔春〕，三月，盜殺韓相俠累",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-26",
+      "category": "agama",
+      "title": "第31经：不如实知集灭道，就不能断",
+      "url": "https://stelfojia2023.github.io/2026/12/26/agama-sa31-shulouna/",
+      "source": "https://suttacentral.net/sa31/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第31经 p.6c04–7a09，至「作禮已，去」",
+      "next_start": "T02n0099 第32经「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
