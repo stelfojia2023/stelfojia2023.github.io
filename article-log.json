@@ -1449,7 +1449,7 @@
       "title": "十六个代理并行，先把题拆成可锁任务",
       "url": "https://stelfojia2023.github.io/2026/12/26/ai-parallel-c-compiler/",
       "source": "https://www.anthropic.com/engineering/building-c-compiler",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1462,7 +1462,7 @@
       "title": "日有食之，只写到日食",
       "url": "https://stelfojia2023.github.io/2026/12/26/tongjian-ri-you-shi-zhi/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "日有食之。",
       "next_start": "〔春〕，三月，盜殺韓相俠累",
       "series_order": null,
@@ -1475,7 +1475,7 @@
       "title": "第31经：不如实知集灭道，就不能断",
       "url": "https://stelfojia2023.github.io/2026/12/26/agama-sa31-shulouna/",
       "source": "https://suttacentral.net/sa31/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第31经 p.6c04–7a09，至「作禮已，去」",
       "next_start": "T02n0099 第32经「如是我聞」",
       "series_order": null,
@@ -1486,26 +1486,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-25 已核验上线《技能是文件夹，先只装名字和说明》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-26 已核验上线《十六个代理并行，先把题拆成可锁任务》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "日有食之",
-      "next_start": "日有食之",
-      "read_until": "鄭人殺其相駟子陽。",
-      "note": "2026-12-25 已核验上线，读完安王四年条下「鄭人殺其相駟子陽。」。下篇从安王五年「日有食之」接。不要把安王六年「鄭駟子陽之黨弒繻公」提前写进下篇的起点。"
+      "next": "〔春〕，三月，盜殺韓相俠累",
+      "next_start": "〔春〕，三月，盜殺韓相俠累",
+      "read_until": "日有食之。",
+      "note": "2026-12-26 已核验上线，读完安王五年条下「日有食之。」。下篇从同一年「〔春〕，三月，盜殺韓相俠累」接。不要把安王六年「鄭駟子陽之黨弒繻公」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第31经「如是我聞」",
-      "next_start": "T02n0099 第31经「如是我聞」",
-      "read_until": "T02n0099 第30经 p.6a24–6c03，至「作禮而去」",
-      "note": "2026-12-25 已核验上线第30经。下一天从第31经接；经题仍作「输屡那」。第30经住地是王舍城迦兰陀竹园，问答是舍利弗与输屡那，短句核心是无常色上说「我胜、我等、我劣」而不见真实。不要把第29经的「说法师」或第23经罗睺罗问法补进第30经。"
+      "next": "T02n0099 第32经「如是我聞」",
+      "next_start": "T02n0099 第32经「如是我聞」",
+      "read_until": "T02n0099 第31经 p.6c04–7a09，至「作禮已，去」",
+      "note": "2026-12-26 已核验上线第31经。下一天从第32经接；经题仍作「输屡那」。第31经住地仍是王舍城迦兰陀竹园，由舍利弗对输屡那说；短句核心是对色、集、灭、道迹「不如实知」则「不堪能断」，「如实知」则「堪能断」。不要把第30经的「我胜、我等、我劣」或得法眼净与归依补进第31经。"
     },
     "matt": {
       "next": null,
       "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-25 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-26 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
