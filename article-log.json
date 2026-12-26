@@ -1488,7 +1488,7 @@
       "title": "沙箱先画边界，再少点同意",
       "url": "https://stelfojia2023.github.io/2026/12/27/ai-claude-code-sandboxing/",
       "source": "https://www.anthropic.com/engineering/claude-code-sandboxing",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1501,7 +1501,7 @@
       "title": "母在不受，母卒乃刺；姊哭出名",
       "url": "https://stelfojia2023.github.io/2026/12/27/tongjian-nie-zheng-xia-lei/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "遂死於政尸之旁。",
       "next_start": "鄭駟子陽之黨弒繻公",
       "series_order": null,
@@ -1514,7 +1514,7 @@
       "title": "第32经：不如实知味患离，就不能超越",
       "url": "https://stelfojia2023.github.io/2026/12/27/agama-sa32-shulouna/",
       "source": "https://suttacentral.net/sa32/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第32经 p.7a10–7b15，至「作禮而去」",
       "next_start": "T02n0099 卷二第33经「如是我聞」",
       "series_order": null,
@@ -1525,19 +1525,19 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-26 已核验上线《十六个代理并行，先把题拆成可锁任务》。没有连载游标，next 保持 null。已读记录只在 entries。2026-12-27 篇已写入拉取请求，published 仍为 false，勿把游标当成已核验。"
+      "note": "2026-12-27 已核验上线《沙箱先画边界，再少点同意》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "〔春〕，三月，盜殺韓相俠累",
-      "next_start": "〔春〕，三月，盜殺韓相俠累",
-      "read_until": "日有食之。",
-      "note": "2026-12-26 已核验上线，读完安王五年条下「日有食之。」。下篇从同一年「〔春〕，三月，盜殺韓相俠累」接。不要把安王六年「鄭駟子陽之黨弒繻公」提前写进下篇的起点。2026-12-27 聂政篇已写入拉取请求，published 仍为 false。"
+      "next": "鄭駟子陽之黨弒繻公",
+      "next_start": "鄭駟子陽之黨弒繻公",
+      "read_until": "遂死於政尸之旁。",
+      "note": "2026-12-27 已核验上线，读完安王五年聂政刺侠累条至「遂死於政尸之旁。」。下篇从安王六年「鄭駟子陽之黨弒繻公」接。不要把安王八年「齊伐魯，取最」提前写进下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 第32经「如是我聞」",
-      "next_start": "T02n0099 第32经「如是我聞」",
-      "read_until": "T02n0099 第31经 p.6c04–7a09，至「作禮已，去」",
-      "note": "2026-12-26 已核验上线第31经。下一天从第32经接；经题仍作「输屡那」。第31经核心是色集灭道迹不如实知则不堪能断。不要把第30经的「我胜、我等、我劣」或第32经的味患离补进第31经。2026-12-27 第32经已写入拉取请求，published 仍为 false。"
+      "next": "T02n0099 卷二第33经「如是我聞」",
+      "next_start": "T02n0099 卷二第33经「如是我聞」",
+      "read_until": "T02n0099 第32经 p.7a10–7b15，至「作禮而去」",
+      "note": "2026-12-27 已核验上线第32经。卷一至此结束。下一天从卷二第33经接；住地改作舍卫国祇树给孤独园，由世尊告诸比丘。第32经核心是色集灭味患离不如实知则不堪能超越。不要把第31经的「色灭道迹 / 不堪能断」或第30经的「我胜、我等、我劣」补进第32经。"
     },
     "matt": {
       "next": null,
