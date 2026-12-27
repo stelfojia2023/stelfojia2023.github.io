@@ -1520,6 +1520,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-28",
+      "category": "ai",
+      "title": "工具先搜再装，中间结果别塞进上下文",
+      "url": "https://stelfojia2023.github.io/2026/12/28/ai-advanced-tool-use/",
+      "source": "https://www.anthropic.com/engineering/advanced-tool-use",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-28",
+      "category": "tongjian",
+      "title": "党杀了公，弟被立为康公",
+      "url": "https://stelfojia2023.github.io/2026/12/28/tongjian-si-ziyang-dang-sha-xugong/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "是為康公。",
+      "next_start": "齊伐魯，取最",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-28",
+      "category": "agama",
+      "title": "第33经：色若是我，就不该有病苦",
+      "url": "https://stelfojia2023.github.io/2026/12/28/agama-sa33-not-self/",
+      "source": "https://suttacentral.net/sa33/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第33经 p.7b22–7c12，至「歡喜奉行」",
+      "next_start": "T02n0099 第34经「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
