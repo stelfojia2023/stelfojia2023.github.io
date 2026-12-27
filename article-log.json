@@ -1527,7 +1527,7 @@
       "title": "工具先搜再装，中间结果别塞进上下文",
       "url": "https://stelfojia2023.github.io/2026/12/28/ai-advanced-tool-use/",
       "source": "https://www.anthropic.com/engineering/advanced-tool-use",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1540,7 +1540,7 @@
       "title": "党杀了公，弟被立为康公",
       "url": "https://stelfojia2023.github.io/2026/12/28/tongjian-si-ziyang-dang-sha-xugong/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "是為康公。",
       "next_start": "齊伐魯，取最",
       "series_order": null,
@@ -1553,7 +1553,7 @@
       "title": "第33经：色若是我，就不该有病苦",
       "url": "https://stelfojia2023.github.io/2026/12/28/agama-sa33-not-self/",
       "source": "https://suttacentral.net/sa33/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第33经 p.7b22–7c12，至「歡喜奉行」",
       "next_start": "T02n0099 第34经「如是我聞」",
       "series_order": null,
@@ -1564,26 +1564,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-27 已核验上线《沙箱先画边界，再少点同意》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-28 已核验上线《工具先搜再装，中间结果别塞进上下文》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "鄭駟子陽之黨弒繻公",
-      "next_start": "鄭駟子陽之黨弒繻公",
-      "read_until": "遂死於政尸之旁。",
-      "note": "2026-12-27 已核验上线，读完安王五年聂政刺侠累条至「遂死於政尸之旁。」。下篇从安王六年「鄭駟子陽之黨弒繻公」接。不要把安王八年「齊伐魯，取最」提前写进下篇的起点。"
+      "next": "齊伐魯，取最",
+      "next_start": "齊伐魯，取最",
+      "read_until": "是為康公。",
+      "note": "2026-12-28 已核验上线，读完安王六年「鄭駟子陽之黨弒繻公，而立其弟乙，是為康公。」。下篇从安王八年「齊伐魯，取最」接。维基文库这一卷在安王六年后直接排安王八年，中间没有安王七年条；不要把「鄭負黍叛，復歸韓」提前写成下篇的起点。"
     },
     "agama": {
-      "next": "T02n0099 卷二第33经「如是我聞」",
-      "next_start": "T02n0099 卷二第33经「如是我聞」",
-      "read_until": "T02n0099 第32经 p.7a10–7b15，至「作禮而去」",
-      "note": "2026-12-27 已核验上线第32经。卷一至此结束。下一天从卷二第33经接；住地改作舍卫国祇树给孤独园，由世尊告诸比丘。第32经核心是色集灭味患离不如实知则不堪能超越。不要把第31经的「色灭道迹 / 不堪能断」或第30经的「我胜、我等、我劣」补进第32经。"
+      "next": "T02n0099 第34经「如是我聞」",
+      "next_start": "T02n0099 第34经「如是我聞」",
+      "read_until": "T02n0099 第33经 p.7b22–7c12，至「歡喜奉行」",
+      "note": "2026-12-28 已核验上线第33经。卷二从此起；住地是舍卫国祇树给孤独园，由世尊告诸比丘。核心是色非是我：若色是我则不应於色病苦生，也不应欲令如是不令如是。不要把第32经的「味患离 / 不堪能超越」或王舍城、舍利弗、输屡那补进第33经。下一天从第34经接，住地改作波罗㮈国仙人住处鹿野苑中。"
     },
     "matt": {
       "next": null,
       "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-27 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-28 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
