@@ -1566,7 +1566,7 @@
       "title": "日合并三万次，源控改成服务端按需取",
       "url": "https://stelfojia2023.github.io/2026/12/29/ai-scion-source-control/",
       "source": "https://www.anthropic.com/engineering/redesigning-source-control",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1579,7 +1579,7 @@
       "title": "齐伐鲁，只写到取最",
       "url": "https://stelfojia2023.github.io/2026/12/29/tongjian-qi-fa-lu-qu-zui/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "齊伐魯，取最。",
       "next_start": "鄭負黍叛，復歸韓",
       "series_order": null,
@@ -1592,7 +1592,7 @@
       "title": "第34经：色非有我，余五比丘心得解脱",
       "url": "https://stelfojia2023.github.io/2026/12/29/agama-sa34-five-bhikkhus/",
       "source": "https://suttacentral.net/sa34/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第34经 p.7c14–8a04，至「歡喜奉行」",
       "next_start": "T02n0099 第35经「如是我聞」",
       "series_order": null,
@@ -1603,26 +1603,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-28 已核验上线《工具先搜再装，中间结果别塞进上下文》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-29 已核验上线《日合并三万次，源控改成服务端按需取》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "齊伐魯，取最",
-      "next_start": "齊伐魯，取最",
-      "read_until": "是為康公。",
-      "note": "2026-12-28 已核验上线，读完安王六年「鄭駟子陽之黨弒繻公，而立其弟乙，是為康公。」。下篇从安王八年「齊伐魯，取最」接。维基文库这一卷在安王六年后直接排安王八年，中间没有安王七年条；不要把「鄭負黍叛，復歸韓」提前写成下篇的起点。"
+      "next": "鄭負黍叛，復歸韓",
+      "next_start": "鄭負黍叛，復歸韓",
+      "read_until": "齊伐魯，取最。",
+      "note": "2026-12-29 已核验上线，读完安王八年「齊伐魯，取最。」。下篇从同一年条下第二条「鄭負黍叛，復歸韓」接。不要把脚注「韓救魯」混进正文，也不要把安王九年「魏伐鄭」提前写成下篇起点。"
     },
     "agama": {
-      "next": "T02n0099 第34经「如是我聞」",
-      "next_start": "T02n0099 第34经「如是我聞」",
-      "read_until": "T02n0099 第33经 p.7b22–7c12，至「歡喜奉行」",
-      "note": "2026-12-28 已核验上线第33经。卷二从此起；住地是舍卫国祇树给孤独园，由世尊告诸比丘。核心是色非是我：若色是我则不应於色病苦生，也不应欲令如是不令如是。不要把第32经的「味患离 / 不堪能超越」或王舍城、舍利弗、输屡那补进第33经。下一天从第34经接，住地改作波罗㮈国仙人住处鹿野苑中。"
+      "next": "T02n0099 第35经「如是我聞」",
+      "next_start": "T02n0099 第35经「如是我聞」",
+      "read_until": "T02n0099 第34经 p.7c14–8a04，至「歡喜奉行」",
+      "note": "2026-12-29 已核验上线第34经。住地是波罗㮈国仙人住处鹿野苑中，由世尊告余五比丘。核心是色非有我：若色有我则不应於色病苦生，也不得欲令如是不令如是；观察作非我、非我所；收束有余五比丘不起诸漏、心得解脱。不要把第33经的「色非是我 / 非我、不异我、不相在」或舍卫国住地补进第34经。下一天从第35经接。"
     },
     "matt": {
       "next": null,
       "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-28 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-29 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
