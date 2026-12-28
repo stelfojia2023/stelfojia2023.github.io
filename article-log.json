@@ -1559,6 +1559,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-29",
+      "category": "ai",
+      "title": "日合并三万次，源控改成服务端按需取",
+      "url": "https://stelfojia2023.github.io/2026/12/29/ai-scion-source-control/",
+      "source": "https://www.anthropic.com/engineering/redesigning-source-control",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-29",
+      "category": "tongjian",
+      "title": "齐伐鲁，只写到取最",
+      "url": "https://stelfojia2023.github.io/2026/12/29/tongjian-qi-fa-lu-qu-zui/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "齊伐魯，取最。",
+      "next_start": "鄭負黍叛，復歸韓",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-29",
+      "category": "agama",
+      "title": "第34经：色非有我，余五比丘心得解脱",
+      "url": "https://stelfojia2023.github.io/2026/12/29/agama-sa34-five-bhikkhus/",
+      "source": "https://suttacentral.net/sa34/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第34经 p.7c14–8a04，至「歡喜奉行」",
+      "next_start": "T02n0099 第35经「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
