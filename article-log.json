@@ -1605,7 +1605,7 @@
       "title": "多代理要有指挥台，技能与自动化一起挂上",
       "url": "https://stelfojia2023.github.io/2026/12/30/ai-codex-app-command-center/",
       "source": "https://openai.com/index/introducing-the-codex-app/",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1618,7 +1618,7 @@
       "title": "负黍叛了，又写复归韩",
       "url": "https://stelfojia2023.github.io/2026/12/30/tongjian-zheng-fuqiu-gui-han/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "鄭負黍叛，復歸韓。",
       "next_start": "魏伐鄭",
       "series_order": null,
@@ -1631,7 +1631,7 @@
       "title": "第35经：当心意识，断欲断色",
       "url": "https://stelfojia2023.github.io/2026/12/30/agama-sa35-three-zhengshi/",
       "source": "https://suttacentral.net/sa35/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第35经 p.8a06–8a20，至「歡喜奉行」",
       "next_start": "T02n0099 第36经「如是我聞」",
       "series_order": null,
@@ -1642,19 +1642,19 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-29 已核验上线《日合并三万次，源控改成服务端按需取》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-30 已核验上线《多代理要有指挥台，技能与自动化一起挂上》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "鄭負黍叛，復歸韓",
-      "next_start": "鄭負黍叛，復歸韓",
-      "read_until": "齊伐魯，取最。",
-      "note": "2026-12-29 已核验上线，读完安王八年「齊伐魯，取最。」。下篇从同一年条下第二条「鄭負黍叛，復歸韓」接。不要把脚注「韓救魯」混进正文，也不要把安王九年「魏伐鄭」提前写成下篇起点。"
+      "next": "魏伐鄭",
+      "next_start": "魏伐鄭",
+      "read_until": "鄭負黍叛，復歸韓。",
+      "note": "2026-12-30 已核验上线，读完安王八年「鄭負黍叛，復歸韓。」。下篇从安王九年「魏伐鄭」接。不要把脚注「韓救魯」混进正文，也不要把安王十年以后的句子提前写成下篇起点。"
     },
     "agama": {
-      "next": "T02n0099 第35经「如是我聞」",
-      "next_start": "T02n0099 第35经「如是我聞」",
-      "read_until": "T02n0099 第34经 p.7c14–8a04，至「歡喜奉行」",
-      "note": "2026-12-29 已核验上线第34经。住地是波罗㮈国仙人住处鹿野苑中，由世尊告余五比丘。核心是色非有我：若色有我则不应於色病苦生，也不得欲令如是不令如是；观察作非我、非我所；收束有余五比丘不起诸漏、心得解脱。不要把第33经的「色非是我 / 非我、不异我、不相在」或舍卫国住地补进第34经。下一天从第35经接。"
+      "next": "T02n0099 第36经「如是我聞」",
+      "next_start": "T02n0099 第36经「如是我聞」",
+      "read_until": "T02n0099 第35经 p.8a06–8a20，至「歡喜奉行」",
+      "note": "2026-12-30 已核验上线第35经。住地是支提竹园精舍，听法者是出家未久的三正士。核心是此心、此意、此识，当思惟此，莫思惟此，断此欲、断此色；色不是常、不变易、正住，接到无常变易法与安乐住、般涅槃；收束有三正士不起诸漏、心得解脱。不要把第34经的「色非有我 / 余五比丘」或波罗㮈国住地补进第35经。下一天从第36经接。"
     },
     "matt": {
       "next": null,
