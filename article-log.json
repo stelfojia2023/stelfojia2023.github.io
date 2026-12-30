@@ -1644,7 +1644,7 @@
       "title": "告警响了，先让 Codex 把证据拢到一处",
       "url": "https://stelfojia2023.github.io/2026/12/31/ai-production-monitoring-codex/",
       "source": "https://developers.openai.com/blog/production-monitoring-with-codex",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1657,7 +1657,7 @@
       "title": "魏伐郑，只写到伐",
       "url": "https://stelfojia2023.github.io/2026/12/31/tongjian-wei-fa-zheng/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "魏伐鄭。",
       "next_start": "晉烈公薨，子孝公傾立",
       "series_order": null,
@@ -1670,7 +1670,7 @@
       "title": "第36经：住自洲法洲，观察忧悲怎样生起",
       "url": "https://stelfojia2023.github.io/2026/12/31/agama-sa36-sixteen-bhikkhus/",
       "source": "https://suttacentral.net/sa36/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第36经 p.8a22–8b12，至「歡喜奉行」",
       "next_start": "T02n0099 第37经「如是我聞」",
       "series_order": null,
@@ -1681,26 +1681,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2026-12-30 已核验上线《多代理要有指挥台，技能与自动化一起挂上》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2026-12-31 已核验上线《告警响了，先让 Codex 把证据拢到一处》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "魏伐鄭",
-      "next_start": "魏伐鄭",
-      "read_until": "鄭負黍叛，復歸韓。",
-      "note": "2026-12-30 已核验上线，读完安王八年「鄭負黍叛，復歸韓。」。下篇从安王九年「魏伐鄭」接。不要把脚注「韓救魯」混进正文，也不要把安王十年以后的句子提前写成下篇起点。"
+      "next": "晉烈公薨，子孝公傾立",
+      "next_start": "晉烈公薨，子孝公傾立",
+      "read_until": "魏伐鄭。",
+      "note": "2026-12-31 已核验上线，读完安王九年「魏伐鄭。」。下篇从同一年「晉烈公薨，子孝公傾立」接。不要把安王十一年以后的句子提前写成下篇起点，也不要把上一年「取最」补进已读的这一句。"
     },
     "agama": {
-      "next": "T02n0099 第36经「如是我聞」",
-      "next_start": "T02n0099 第36经「如是我聞」",
-      "read_until": "T02n0099 第35经 p.8a06–8a20，至「歡喜奉行」",
-      "note": "2026-12-30 已核验上线第35经。住地是支提竹园精舍，听法者是出家未久的三正士。核心是此心、此意、此识，当思惟此，莫思惟此，断此欲、断此色；色不是常、不变易、正住，接到无常变易法与安乐住、般涅槃；收束有三正士不起诸漏、心得解脱。不要把第34经的「色非有我 / 余五比丘」或波罗㮈国住地补进第35经。下一天从第36经接。"
+      "next": "T02n0099 第37经「如是我聞」",
+      "next_start": "T02n0099 第37经「如是我聞」",
+      "read_until": "T02n0099 第36经 p.8a22–8b12，至「歡喜奉行」",
+      "note": "2026-12-31 已核验上线第36经。住地是摩偷罗国跋提河侧伞盖菴罗树园。核心是住自洲法洲、正观察忧悲恼苦因何生与长，接到有色、因色、系著色，以及十六比丘不生诸漏、心得解脱。不要把第35经的「三正士 / 当思惟此」或支提竹园精舍补进第36经。下一天从第37经接（舍卫国，我不与世间诤）。"
     },
     "matt": {
       "next": null,
       "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-30 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2026-12-31 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
