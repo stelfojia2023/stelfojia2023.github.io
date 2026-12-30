@@ -1637,6 +1637,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2026-12-31",
+      "category": "ai",
+      "title": "告警响了，先让 Codex 把证据拢到一处",
+      "url": "https://stelfojia2023.github.io/2026/12/31/ai-production-monitoring-codex/",
+      "source": "https://developers.openai.com/blog/production-monitoring-with-codex",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-31",
+      "category": "tongjian",
+      "title": "魏伐郑，只写到伐",
+      "url": "https://stelfojia2023.github.io/2026/12/31/tongjian-wei-fa-zheng/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "魏伐鄭。",
+      "next_start": "晉烈公薨，子孝公傾立",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2026-12-31",
+      "category": "agama",
+      "title": "第36经：住自洲法洲，观察忧悲怎样生起",
+      "url": "https://stelfojia2023.github.io/2026/12/31/agama-sa36-sixteen-bhikkhus/",
+      "source": "https://suttacentral.net/sa36/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第36经 p.8a22–8b12，至「歡喜奉行」",
+      "next_start": "T02n0099 第37经「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
