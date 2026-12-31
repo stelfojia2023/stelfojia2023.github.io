@@ -1676,6 +1676,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2027-01-01",
+      "category": "ai",
+      "title": "安全审查要先进仓库，再跟进流水线",
+      "url": "https://stelfojia2023.github.io/2027/01/01/ai-codex-security-sdlc/",
+      "source": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2027-01-01",
+      "category": "tongjian",
+      "title": "烈公薨，子孝公倾立",
+      "url": "https://stelfojia2023.github.io/2027/01/01/tongjian-jin-liegong-xiao/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "晉烈公薨，子孝公傾立。",
+      "next_start": "秦伐韓宜陽，取六邑",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2027-01-01",
+      "category": "agama",
+      "title": "第37经：我不与世间诤，有无跟着智者说",
+      "url": "https://stelfojia2023.github.io/2027/01/01/agama-sa37-no-quarrel/",
+      "source": "https://suttacentral.net/sa37/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第37经 p.8b16–8c07，至「歡喜奉行」",
+      "next_start": "T02n0099 第38经「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
