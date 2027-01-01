@@ -1715,6 +1715,45 @@
       "series_order": null,
       "skill_slug": null,
       "next_cursor": null
+    },
+    {
+      "date": "2027-01-02",
+      "category": "ai",
+      "title": "把代理嵌进现有产品，不要人人都挤进通用聊天框",
+      "url": "https://stelfojia2023.github.io/2027/01/02/ai-codex-as-a-platform/",
+      "source": "https://developers.openai.com/blog/codex-as-a-platform",
+      "published": false,
+      "read_until": null,
+      "next_start": null,
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2027-01-02",
+      "category": "tongjian",
+      "title": "秦伐韩宜阳，取六邑",
+      "url": "https://stelfojia2023.github.io/2027/01/02/tongjian-qin-fa-han-yiyang/",
+      "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+      "published": false,
+      "read_until": "秦伐韓宜陽，取六邑。",
+      "next_start": "初，田恆生襄子盤",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
+    },
+    {
+      "date": "2027-01-02",
+      "category": "agama",
+      "title": "第38经：器用世间名，再说世间世间法",
+      "url": "https://stelfojia2023.github.io/2027/01/02/agama-sa38-common-names/",
+      "source": "https://suttacentral.net/sa38/lzh/taisho",
+      "published": false,
+      "read_until": "T02n0099 第38经 p.8c09–8c25，至「歡喜奉行」",
+      "next_start": "T02n0099 第39经「如是我聞」",
+      "series_order": null,
+      "skill_slug": null,
+      "next_cursor": null
     }
   ],
   "cursors": {
