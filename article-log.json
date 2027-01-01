@@ -1722,7 +1722,7 @@
       "title": "把代理嵌进现有产品，不要人人都挤进通用聊天框",
       "url": "https://stelfojia2023.github.io/2027/01/02/ai-codex-as-a-platform/",
       "source": "https://developers.openai.com/blog/codex-as-a-platform",
-      "published": false,
+      "published": true,
       "read_until": null,
       "next_start": null,
       "series_order": null,
@@ -1735,7 +1735,7 @@
       "title": "秦伐韩宜阳，取六邑",
       "url": "https://stelfojia2023.github.io/2027/01/02/tongjian-qin-fa-han-yiyang/",
       "source": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
-      "published": false,
+      "published": true,
       "read_until": "秦伐韓宜陽，取六邑。",
       "next_start": "初，田恆生襄子盤",
       "series_order": null,
@@ -1748,7 +1748,7 @@
       "title": "第38经：器用世间名，再说世间世间法",
       "url": "https://stelfojia2023.github.io/2027/01/02/agama-sa38-common-names/",
       "source": "https://suttacentral.net/sa38/lzh/taisho",
-      "published": false,
+      "published": true,
       "read_until": "T02n0099 第38经 p.8c09–8c25，至「歡喜奉行」",
       "next_start": "T02n0099 第39经「如是我聞」",
       "series_order": null,
@@ -1759,26 +1759,26 @@
   "cursors": {
     "ai": {
       "next": null,
-      "note": "2027-01-01 已核验上线《安全审查要先进仓库，再跟进流水线》。没有连载游标，next 保持 null。已读记录只在 entries。"
+      "note": "2027-01-02 已核验上线《把代理嵌进现有产品，不要人人都挤进通用聊天框》。没有连载游标，next 保持 null。已读记录只在 entries。"
     },
     "tongjian": {
-      "next": "秦伐韓宜陽，取六邑",
-      "next_start": "秦伐韓宜陽，取六邑",
-      "read_until": "晉烈公薨，子孝公傾立。",
-      "note": "2027-01-01 已核验上线，读完安王九年「晉烈公薨，子孝公傾立。」。下篇从安王十一年「秦伐韓宜陽，取六邑」接。不要把安王十二年以后的句子提前写成下篇起点，也不要把同一年「魏伐鄭」补进已读的这一句。"
+      "next": "初，田恆生襄子盤",
+      "next_start": "初，田恆生襄子盤",
+      "read_until": "秦伐韓宜陽，取六邑。",
+      "note": "2027-01-02 已核验上线，读完安王十一年「秦伐韓宜陽，取六邑。」。下篇从同一年「初，田恆生襄子盤」接（正文带倒叙与「是歲，田和遷齊康公於海上」）。不要把安王十二年以后的句子提前写成下篇起点，也不要把已读的「秦伐韓宜陽，取六邑」再发一次。"
     },
     "agama": {
-      "next": "T02n0099 第38经「如是我聞」",
-      "next_start": "T02n0099 第38经「如是我聞」",
-      "read_until": "T02n0099 第37经 p.8b16–8c07，至「歡喜奉行」",
-      "note": "2027-01-01 已核验上线第37经。住地是舍卫国祇树给孤独园。核心是我不与世间诤、世间智者言有我亦言有、言无我亦言无，接到世间世间法即色等无常苦变易法，以及盲无目不知不见非我咎。不要把第36经的「住自洲法洲 / 十六比丘」或摩偷罗住地补进第37经。下一天从第38经接（舍卫国，世人为卑下业）。"
+      "next": "T02n0099 第39经「如是我聞」",
+      "next_start": "T02n0099 第39经「如是我聞」",
+      "read_until": "T02n0099 第38经 p.8c09–8c25，至「歡喜奉行」",
+      "note": "2027-01-02 已核验上线第38经。住地是舍卫国祇树给孤独园。核心是世人卑下业、巨富世人都知，如世人所知我也如是说，莫令我异於世人；再用一器多名作譬，接到世间世间法即色等无常苦变易法，以及盲无目不知不见其如之何。不要把第37经的「我不与世间诤 / 世间智者言有」整段补进第38经。下一天从第39经接（舍卫国，有五种种子）。"
     },
     "matt": {
       "next": null,
       "next_cursor": null,
       "series_order": 25,
       "skill_slug": "tdd",
-      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2027-01-01 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
+      "note": "第25课 tdd 已于 2026-12-20 核验上线。https://www.aihero.dev/skills 的 Reference 栏到 tdd 为止，后面没有下一项。2027-01-02 仍跳过 Matt 栏。按计划停止并询问后续选择，不自动换目录或开新系列。Shaping 栏里尚未单讲的 prototype、research 不倒回去重排。"
     }
   },
   "entry_schema": {
